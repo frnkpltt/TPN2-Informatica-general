@@ -59,8 +59,8 @@ async function setup() {
   // NUEVO
   document.querySelector('#reiniciar').addEventListener('click', reiniciarRecorrido);
     prepararFicha();
-
-} construirLista();
+  construirLista();
+} 
   actualizarLista();
   document.querySelector('#cambiarVista').addEventListener('click', cambiarVista);
 
