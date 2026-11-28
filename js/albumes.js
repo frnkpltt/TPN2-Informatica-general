@@ -24,7 +24,7 @@ const albumes = [
     titulo: "Un baión para el ojo idiota",
     anio: 1988,
     banda: "redondos",
-    imagen: "img/albumes/baión.jpeg",
+    imagen: "img/albumes/baion.jpeg",
     descripcion: "Editado en 1988, Un baión para el ojo idiota marca el salto del universo Solari desde el culto subterráneo hacia la masividad, con Patricio Rey y sus Redonditos de Ricota sonando más potentes, directos y afiatados que nunca. Con una producción más robusta y visceral, el álbum captura el pulso social y el auge de la cultura mediática en la Argentina de fines de los años ochenta. En este tercer capítulo, el Indio Solari afila su mirada irónica sobre la alienación televisiva, el consumo y los márgenes urbanos, alternando crudeza callejera con pasajes de profunda sensibilidad. Respaldado por una banda en estado de gracia que entrega un rock filoso y arrollador, el disco alumbró clásicos infaltables como «Todo un palo», «Masacre en el puticlub», «Vencedores vencidos» y «Aquella solitaria vaca cubana», transformando sus canciones en verdaderos rituales colectivos."
     },
    {

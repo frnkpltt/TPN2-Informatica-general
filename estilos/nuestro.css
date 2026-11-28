@@ -501,7 +501,7 @@ a {
 }
 
 .tarjeta-inicio h3 {
-    color: rgb(131, 9, 9);
+    color: rgb(245, 0, 0);
     font-family: 'Milonga', cursive;
     font-size: 1.3rem;
     margin-top: 10px;
@@ -513,7 +513,7 @@ a {
 /* Bordes y efectos de las tarjetas de inicio */
 
 .tarjeta-inicio {
-    border: 2px solid rgb(131, 9, 9);
+    border: 2px solid rgb(245, 0, 0);
     border-radius: 8px;
     padding: 10px;
     transition: transform 0.3s ease;
@@ -531,7 +531,7 @@ a {
 }
 /* Cambio de color al hacer click */
 .tarjeta-inicio:active {
-    background-color: rgb(131, 9, 9);
+    background-color: rgb(245, 0, 0);
     border-color: white;
 }
 
@@ -546,7 +546,7 @@ a {
 }
 
 .navbar .dropdown-item.active {
-    background-color: rgb(131, 9, 9);
+    background-color: rgb(245, 0, 0);
     color: white;
 }
 
@@ -557,7 +557,7 @@ a {
 #piePagina {
     background-color: #1e1e1e;
     color: #ffffff;
-    border-top: 3px solid rgb(131, 9, 9);
+    border-top: 3px solid rgb(245, 0, 0);
     text-align: left;
 }
 
@@ -587,5 +587,8 @@ a {
 }
 
 #piePagina a:hover {
-    color: #c0392b;
+    color: rgb(245, 0, 0);
 }
+
+.bloque-ensayo { color: rgb(245, 0, 0);
+  font-family: 'Milonga', cursive; }
