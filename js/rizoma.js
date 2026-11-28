@@ -28,7 +28,7 @@ async function setup() {
   lienzo.parent(contenedor);
   camara = createCamera();
 
-  const piezas = await cargarArchivo();   // NUEVO
+  const piezas = await cargarArchivo();
 
   // Semilla propia de cada visitante
   let semilla = localStorage.getItem('rizoma-semilla');
@@ -38,11 +38,11 @@ async function setup() {
   }
   randomSeed(Number(semilla));
 
-  // Primero los recuerdos (ahora desde el JSON)
+  // Primero los recuerdos (desde el JSON)
   for (let i = 0; i < piezas.length; i++) {
     const foto = {
       id: piezas[i].id,
-      datos: piezas[i],               // NUEVO: todo lo que necesita la ficha
+      datos: piezas[i],
       pos: puntoEnEsfera(RADIO)
     };
     fotos.push(foto);
@@ -54,13 +54,23 @@ async function setup() {
     anonimos.push(puntoEnEsfera(RADIO));
   }
 
-  cargarRecorrido();  // NUEVO
+  cargarRecorrido();
 
-  // NUEVO
   document.querySelector('#reiniciar').addEventListener('click', reiniciarRecorrido);
-    prepararFicha();
+  prepararFicha();
+
+  // La lista va recién ahora: fotos y recorrido ya están cargados
   construirLista();
-} 
+  actualizarLista();
+  document.querySelector('#cambiarVista').addEventListener('click', cambiarVista);
+
+  // Vista inicial: lista si la eligió, o si nunca eligió y la pantalla es táctil
+  const guardada = localStorage.getItem('rizoma-vista');
+  const esTactil = window.matchMedia('(pointer: coarse)').matches;
+  if (guardada === 'lista' || (guardada === null && esTactil)) {
+    cambiarVista();
+  }
+}   // <- la llave de cierre de setup va al final de todo
   actualizarLista();
   document.querySelector('#cambiarVista').addEventListener('click', cambiarVista);
 
