@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ladrón de mi cerebro - Foro de fans</title>
+    <title>Ladrón de mi cerebro - Carta al Indio</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Arvo:ital,wght@0,400;0,700;1,400;1,700&family=Barlow:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Milonga&family=New+Rocker&display=swap" rel="stylesheet">
@@ -19,7 +19,7 @@
 
         <!-- Nombre de la página -->
         
-        <h1>Foro de fans</h1>
+        <h1>Carta al Indio</h1>
       
       
 
@@ -47,7 +47,7 @@
 
                     <ul class="dropdown-menu">
                         <li><a class="dropdown-item" href="index.html">INICIO</a></li>
-                        <li><a class="dropdown-item" href="contacto.html">FORO</a></li>
+                        <li><a class="dropdown-item" href="contacto.html">CARTAS</a></li>
                         <li><a class="dropdown-item" href="creditos.html">CRÉDITOS</a></li>
                     </ul>
                 </li>
@@ -92,65 +92,36 @@
 <main class="container my-5">
 
     <section class="foro">
-        <h2>Foro de fans</h2>
-        <p>Queremos saber cómo el Indio influyó en tu vida. Nos gustaría que nos cuentes
-            una anécdota, un recuerdo, una historia o simplemente nos cuentes qué significa
-            el Indio para vos.
-        </p>
+<section class="seccion-carta">
+    <h2>Mandale una carta al Indio</h2>
 
-        <!-- Formulario para escribir un mensaje -->
-        <form id="formularioForo">
+    <!-- Formulario -->
+    <form id="formularioCarta">
+        <div class="mb-3">
+            <label for="remitente" class="form-label">Tu nombre</label>
+            <input type="text" id="remitente" class="form-control">
+        </div>
+        <div class="mb-3">
+            <label for="textoCarta" class="form-label">Tu carta</label>
+            <textarea id="textoCarta" class="form-control" rows="6"></textarea>
+        </div>
+        <button type="submit" class="btn" id="botonEnviar">Enviar carta</button>
+    </form>
 
-            <div class="mb-3">
-                <label for="nombre" class="form-label">Nombre</label>
-                <input
-                    type="text"
-                    id="nombre"
-                    class="form-control"
-                    placeholder="Ingresá tu nombre"
-                    required
-                    maxlength="50"
-                >
-            </div>
+    <!-- Animación del buzón (oculta hasta que se envía) -->
+    <div id="escenaBuzon" class="escena-buzon d-none">
+        <div id="carta" class="carta"></div>
+        <div class="buzon">
+            <div class="ranura"></div>
+            <div id="bandera" class="bandera"></div>
+        </div>
+        <div class="poste"></div>
+    </div>
 
-            <div class="mb-3">
-                <label for="textoMensaje" class="form-label">Mensaje</label>
-                <textarea
-                    id="textoMensaje"
-                    class="form-control"
-                    rows="4"
-                    placeholder="Escribí tu mensaje..."
-                    required
-                    maxlength="2000"
-                ></textarea>
-            </div>
-
-            <div class="mb-3">
-                <label for="foto" class="form-label">
-                    Foto (opcional)
-                </label>
-                <input
-                    type="file"
-                    id="foto"
-                    class="form-control"
-                    accept="image/*"
-                >
-            </div>
-
-            <button type="submit" class="btn btn-primary">
-                Publicar mensaje
-            </button>
-
-        </form>
-    </section>
+    <p id="mensajeCarta" class="mensaje-carta"></p>
+</section>
 
     <hr class="my-5">
-
-    <!-- Acá van a aparecer los mensajes publicados -->
-    <section class="mensajes">
-        <h2>Mensajes de la comunidad</h2>
-        <div id="listaMensajes"></div>
-    </section>
 
 </main>
 
@@ -171,7 +142,7 @@
                 <h3>Inicio</h3>
                 <ul class="list-unstyled">
                     <li class="mb-2"><a href="index.html">Inicio</a></li>
-                    <li class="mb-2"><a href="contacto.html">Foro</a></li>
+                    <li class="mb-2"><a href="contacto.html">Cartas</a></li>
                     <li class="mb-2"><a href="creditos.html">Créditos</a></li>
                 </ul>
             </div>
@@ -201,6 +172,6 @@
 </footer>
 
      <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
-     <script src="js/foro.js"></script>
+     <script src="js/cartas.js"></script>
 </body>
 </html>

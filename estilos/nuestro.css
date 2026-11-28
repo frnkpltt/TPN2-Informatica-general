@@ -82,38 +82,138 @@ a {
 }
 
 
-/* Foro de fans */
+/* ------------------------------------------------------------------- */
 
-.btn {
-    background-color: black;
-    font-family: inherit;
-    color: white;
-    border-color: rgb(131, 9, 9) ;
+/* ===== Carta al Indio ===== */
+
+/* Escenario de la animación: todo se posiciona adentro */
+.escena-buzon {
+    position: relative;
+    width: 260px;
+    height: 320px;
+    margin: 2rem auto;
 }
 
-.mb-3 {
-    font-family: inherit;
-    color: rgb(131, 9, 9);
+/* La carta (sobre) */
+.carta {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    width: 90px;
+    height: 60px;
+    background-color: #f4ecc8;
+    border: 1px solid #b8ad80;
+    border-radius: 3px;
+    transform: translateX(-50%);
+    z-index: 1;          /* queda DETRÁS del buzón */
+    opacity: 0;          /* invisible hasta que arranca la animación */
 }
 
-.form-control {
-    font-family: inherit;
-   ;border-color: rgb(131, 9, 9) ;
+/* Solapa del sobre: un triángulo hecho con bordes */
+.carta::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    border-left: 45px solid transparent;
+    border-right: 45px solid transparent;
+    border-top: 32px solid #e6d9a8;
 }
 
-.foto-mensaje {
-    display: block;
-    max-width: 100%;
-    max-height: 400px;
-    object-fit: contain;
-    margin-top: 1rem;
+/* Cuando JS le agrega la clase "enviando", arranca la animación */
+.carta.enviando {
+    animation: meterCarta 1.8s ease-in forwards;
 }
 
-#listaMensajes .card {
-    font-family: inherit;
-    background-color: black;
+@keyframes meterCarta {
+    0%   { transform: translate(-50%, -40px) rotate(-8deg); opacity: 0; }
+    20%  { transform: translate(-50%, 0) rotate(0deg); opacity: 1; }
+    50%  { transform: translate(-50%, 30px); opacity: 1; }    /* se frena sobre la ranura */
+    100% { transform: translate(-50%, 180px); opacity: 1; }   /* baja y queda escondida detrás del buzón */
 }
 
+/* El buzón */
+.buzon {
+    position: absolute;
+    bottom: 80px;
+    left: 50%;
+    width: 180px;
+    height: 140px;
+    background-color: rgb(131, 9, 9);
+    border-radius: 6px;
+    transform: translateX(-50%);
+    z-index: 2;          /* queda DELANTE de la carta */
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.45);
+}
+
+/* La ranura, justo en el borde de arriba */
+.ranura {
+    position: absolute;
+    top: -5px;
+    left: 50%;
+    width: 110px;
+    height: 10px;
+    background-color: #111;
+    border-radius: 5px;
+    transform: translateX(-50%);
+}
+
+/* La banderita: empieza bajada (acostada) */
+.bandera {
+    position: absolute;
+    top: 20px;
+    right: -12px;
+    width: 10px;
+    height: 45px;
+    background-color: #f1c40f;
+    transform-origin: bottom center;
+    transform: rotate(90deg);
+    transition: transform 0.4s;
+}
+
+/* Cuando JS le agrega "levantada", se para */
+.bandera.levantada {
+    transform: rotate(0deg);
+}
+
+/* Poste del buzón */
+.poste {
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    width: 20px;
+    height: 80px;
+    background-color: #3b2a1a;
+    transform: translateX(-50%);
+}
+
+.mensaje-carta {
+    text-align: center;
+    font-size: 1.1rem;
+}
+
+/* Etiquetas "Tu nombre" y "Tu carta" en blanco */
+/* Se usa #formularioCarta para ganarle a las reglas generales del sitio */
+#formularioCarta label {
+    color: #ffffff;
+}
+
+/* Botón "Enviar carta" */
+/* Se usa #botonEnviar para ganarle a la clase .btn de Bootstrap */
+#botonEnviar {
+    background-color: rgb(131, 9, 9);
+    border-color: rgb(131, 9, 9);
+    color: #ffffff;
+    border-radius: 30px;
+    padding: 10px 24px;
+}
+
+#botonEnviar:hover {
+    background-color: #c0392b;
+    border-color: #c0392b;
+}
+
+/* ---------------------------------------------------- */
 
 /* Reproductor de música */
 
