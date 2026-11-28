@@ -266,7 +266,7 @@ a {
 
 /* Archivo visual (rizoma) */
 #rizoma {
-  height: 75vh;
+  height: 60vh;
   padding: 0;
 }
 
@@ -354,6 +354,7 @@ a {
         width: 100%;
         max-width: 300px;
     }
+    #rizoma { height: 75vh;}
 }
 
 /* ---------------------------------------------------- */

@@ -22,6 +22,8 @@ let c1, c2, c3 = 255;
 let vista = 'esfera';    // 'esfera' o 'lista'
 let tarjetas = {};       // id → botón de la lista
 
+const CLAVE_VISTA = 'rizoma-vista-2';   // si algún día cambia la lógica, se sube el número
+
 async function setup() {
   const contenedor = document.querySelector('#rizoma');
   const lienzo = createCanvas(contenedor.clientWidth, contenedor.clientHeight, WEBGL);
@@ -62,13 +64,18 @@ async function setup() {
   // La lista va recién ahora: fotos y recorrido ya están cargados
   construirLista();
   actualizarLista();
-  document.querySelector('#cambiarVista').addEventListener('click', cambiarVista);
+
+  // Solo cuando la persona toca el botón se guarda su elección
+  document.querySelector('#cambiarVista').addEventListener('click', function () {
+    cambiarVista();
+    localStorage.setItem(CLAVE_VISTA, vista);
+  });
 
   // Vista inicial: lista si la eligió, o si nunca eligió y la pantalla es táctil
-  const guardada = localStorage.getItem('rizoma-vista');
+  const guardada = localStorage.getItem(CLAVE_VISTA);
   const esTactil = window.matchMedia('(pointer: coarse)').matches;
   if (guardada === 'lista' || (guardada === null && esTactil)) {
-    cambiarVista();
+    cambiarVista();   // cambio automático: no se guarda
   }
 }   // <- la llave de cierre de setup va al final de todo
   actualizarLista();
@@ -426,5 +433,4 @@ function cambiarVista() {
     loop();
     boton.innerText = 'Ver como lista';
   }
-  localStorage.setItem('rizoma-vista', vista);
 }
