@@ -77,14 +77,8 @@ async function setup() {
   if (guardada === 'lista' || (guardada === null && esTactil)) {
     cambiarVista();   // cambio automático: no se guarda
   }
+  console.log('setup terminó');
 }   // <- la llave de cierre de setup va al final de todo
-  actualizarLista();
-  document.querySelector('#cambiarVista').addEventListener('click', cambiarVista);
-
-  if (localStorage.getItem('rizoma-vista') === 'lista') {
-    cambiarVista();
-  }
-
 
 async function cargarArchivo() {
   try {
@@ -401,11 +395,12 @@ function construirLista() {
 
 function actualizarLista() {
   for (let i = 0; i < fotos.length; i++) {
-    const id = fotos[i].id;
-    const visitada = recorrido.includes(id);
-    // toggle con segundo parámetro: true agrega la clase, false la quita
-    tarjetas[id].classList.toggle('visitada', visitada);
-    tarjetas[id].querySelector('.estado').innerText = visitada ? ' (visitado)' : '';
+    const tarjeta = tarjetas[fotos[i].id];
+    if (tarjeta === undefined) continue;   // si la tarjeta no existe, se salta
+
+    const visitada = recorrido.includes(fotos[i].id);
+    tarjeta.classList.toggle('visitada', visitada);
+    tarjeta.querySelector('.estado').innerText = visitada ? ' (visitado)' : '';
   }
 }
 
