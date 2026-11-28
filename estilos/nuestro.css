@@ -262,6 +262,8 @@ a {
     border-color: rgb(131, 9, 9);
 }
 
+/* ---------------------------------------------------- */
+
 /* Archivo visual (rizoma) */
 #rizoma {
   height: 75vh;
@@ -354,6 +356,8 @@ a {
     }
 }
 
+/* ---------------------------------------------------- */
+
 /* Línea de tiempo */
 
 .hoja {
@@ -406,26 +410,44 @@ a {
     margin: 0 auto 1rem;
 }
 
-/* Aviso fijo para pausar o retomar el recorrido de la línea de tiempo */
-#avisoRecorrido {
+/* Botonera fija de la línea de tiempo (⏯ y ⏩) */
+#botoneraRecorrido {
     position: fixed;
     bottom: 20px;
     left: 50%;
     transform: translateX(-50%);
+    display: flex;
+    gap: 12px;
     background-color: #1e1e1e;
-    color: #ffffff;
-    padding: 8px 18px;
+    padding: 8px 14px;
     border-radius: 30px;
-    font-size: 0.9rem;
-    margin: 0;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
     z-index: 10;
 }
 
-#avisoRecorrido.pausado {
+#botoneraRecorrido button {
+    width: 48px;
+    height: 48px;
+    border: none;
+    border-radius: 50%;
+    background-color: rgb(131, 9, 9);
+    color: #ffffff;
+    font-size: 1.4rem;
+    line-height: 1;
+    cursor: pointer;
+}
+
+#botoneraRecorrido button:hover {
     background-color: #c0392b;
 }
 
+/* ⏯ cuando el recorrido está pausado: cambia de color para que se note */
+#botoneraRecorrido button.pausado {
+    background-color: #f4ecc8;
+    color: #1e1e1e;
+}
 
+/* ---------------------------------------------------- */
 
 /* Ventana emergente de los álbumes */
 #modalAlbum .modal-content {
@@ -457,6 +479,8 @@ a {
     width: 100%;
     height: auto;
 }
+
+/* ---------------------------------------------------- */
 
 /* Inicio: recorrido musical y cultura ricotera */
 
@@ -550,9 +574,9 @@ a {
     color: white;
 }
 
+/* ---------------------------------------------------- */
+
 /* Footer */
-
-
 /* Se usa #piePagina para ganarle a Bootstrap y a las reglas generales del sitio */
 #piePagina {
     background-color: #1e1e1e;

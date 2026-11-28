@@ -113,62 +113,107 @@ const hitos = [
     },
 ];
 
+
 const lineaTiempo = document.querySelector('#lineaTiempo');
 
 // ============================================
-// Pausa del recorrido automático
+// Estado del recorrido
 // ============================================
 
 // false = el recorrido avanza (se escribe el texto y la página baja sola)
 // true = todo está frenado y el usuario puede moverse libremente
 let enPausa = false;
 
-// true cuando ya se escribieron todos los hitos
-let terminado = false;
+// Posición (en el array hitos) del hito que se está mostrando ahora
+let indiceActual = 0;
+
+// true cuando el hito actual ya se completó con el botón ⏩
+// y todavía no empezó el siguiente
+let hitoCompleto = false;
 
 // Guarda la máquina de escribir del hito que se está escribiendo ahora,
-// para poder frenarla o arrancarla desde el clic
+// para poder frenarla o arrancarla desde los botones
 let maquinaActual = null;
 
-// Aviso fijo en la pantalla para que el usuario sepa que puede pausar
-let aviso = document.createElement('p');
-aviso.id = 'avisoRecorrido';
-aviso.innerText = 'Click=pausa';
-document.body.append(aviso);
+// Tarjeta del hito que se está escribiendo ahora
+let tarjetaActual = null;
 
-document.addEventListener('click', function (evento) {
-    // Si ya terminó el recorrido, no hay nada que pausar
-    if (terminado) {
-        return;
-    }
+// ============================================
+// Botonera fija abajo de la pantalla
+// ============================================
 
-    // [FUERA DE CLASE] evento.target es el elemento exacto donde se hizo clic.
-    // .closest('header') busca si ese elemento está dentro del <header>
-    // (o es el header mismo). Si lo está, devuelve el header; si no, devuelve null.
-    // Así los clics en el menú no pausan ni retoman el recorrido.
-    if (evento.target.closest('header')) {
-        return;
-    }
+let botonera = document.createElement('div');
+botonera.id = 'botoneraRecorrido';
 
+// Botón ⏯: reproduce y pausa
+let botonPausa = document.createElement('button');
+botonPausa.innerText = '⏯';
+botonPausa.title = 'Reproducir / pausar';
+
+// Botón ⏩: completa el hito que se está escribiendo
+let botonAdelantar = document.createElement('button');
+botonAdelantar.innerText = '⏩';
+botonAdelantar.title = 'Mostrar el hito completo';
+
+botonera.append(botonPausa);
+botonera.append(botonAdelantar);
+document.body.append(botonera);
+
+// ---------- Botón ⏯ ----------
+botonPausa.addEventListener('click', function () {
     // Invierte el valor: si era false pasa a true, y al revés
     enPausa = !enPausa;
+
+    // Le pone o le saca la clase "pausado" para que el CSS lo pinte distinto
+    botonPausa.classList.toggle('pausado');
 
     if (enPausa) {
         // [FUERA DE CLASE] stop() frena la máquina de escribir justo donde está.
         // No se escriben letras nuevas, así que la página tampoco baja.
         maquinaActual.stop();
+    } else if (hitoCompleto) {
+        // Si el hito se había completado con ⏩, sigue con el próximo
+        escribirHito(indiceActual + 1);
     } else {
-        // [FUERA DE CLASE] start() la vuelve a arrancar desde donde quedó
+        // [FUERA DE CLASE] start() vuelve a arrancar la máquina desde donde quedó
         maquinaActual.start();
     }
+});
 
-    // Cambia el texto del aviso según el estado (operador ternario)
-    aviso.innerText = enPausa
-        ? 'Click=reanudar'
-        : 'Click=pausa';
+// ---------- Botón ⏩ ----------
+botonAdelantar.addEventListener('click', function () {
+    // Si el hito ya está completo, no hay nada que adelantar
+    if (hitoCompleto) {
+        return;
+    }
 
-    // Le pone o le saca la clase "pausado" para cambiarle el color en el CSS
-    aviso.classList.toggle('pausado');
+    let hito = hitos[indiceActual];
+
+    // Freno la máquina para que no siga escribiendo encima
+    maquinaActual.stop();
+
+    // Reemplazo lo que se llevaba escrito por el hito completo
+    tarjetaActual.innerHTML =
+        '<img src="' + hito.imagen + '" alt="' + hito.titulo + '" class="img-hito">' +
+        '<h3>' + hito.anio + ' · ' + hito.titulo + '</h3>' +
+        '<p>' + hito.descripcion + '</p>';
+
+    hitoCompleto = true;
+
+    // Si el recorrido no está pausado, baja hasta el hito y,
+    // después de una pausa corta, empieza el siguiente
+    if (!enPausa) {
+        // [FUERA DE CLASE] scrollIntoView: ver la explicación más abajo
+        tarjetaActual.scrollIntoView({ block: 'end' });
+
+        setTimeout(function () {
+            // Vuelvo a revisar: en esta espera el usuario pudo haber pausado,
+            // o haber apretado ⏯ y empezado el siguiente
+            if (!enPausa && hitoCompleto) {
+                escribirHito(indiceActual + 1);
+            }
+        }, 800);
+    }
 });
 
 // ============================================
@@ -176,12 +221,15 @@ document.addEventListener('click', function (evento) {
 // ============================================
 
 function escribirHito(i) {
-    // Corte: si ya no quedan hitos, termina y saca el aviso de la pantalla
+    // Corte: si ya no quedan hitos, termina y saca la botonera de la pantalla
     if (i >= hitos.length) {
-        terminado = true;
-        aviso.remove();
+        botonera.remove();
         return;
     }
+
+    // Actualizo el estado: este es el hito actual y todavía no está completo
+    indiceActual = i;
+    hitoCompleto = false;
 
     let hito = hitos[i];
 
@@ -189,6 +237,7 @@ function escribirHito(i) {
     let tarjeta = document.createElement('div');
     tarjeta.classList.add('hito');
     lineaTiempo.append(tarjeta);
+    tarjetaActual = tarjeta;
 
     // [FUERA DE CLASE] new Typewriter(elemento, opciones) crea la máquina de escribir
     // de la librería Typewriter.js, que va a escribir adentro de "tarjeta".
@@ -215,7 +264,7 @@ function escribirHito(i) {
         }
     });
 
-    // La guardo como la máquina actual para que el clic pueda frenarla
+    // La guardo como la máquina actual para que los botones puedan frenarla
     maquinaActual = maquina;
 
     maquina
