@@ -408,11 +408,68 @@ a {
   cursor: pointer;
 }
 
-/* Marca lo que falta completar: sacar al entregar */
-.pendiente {
-  border: 1px dashed rgb(255, 255, 255);
-  padding: 0.25rem 0.5rem;
+/* Legado */
+#legado h2 { color: rgb(245, 0, 0); }
+
+#legado h3 {
+  font-family: 'Milonga', cursive;
+  color: rgb(245, 0, 0);
 }
+
+#legado h4 {
+  font-family: 'Milonga', cursive;
+  color: white;
+  font-size: 1.2rem;
+}
+
+#legado p { font-size: 1rem; }
+
+#legado a {
+  color: #f0a5a5;                 /* el negro global sería invisible sobre el fondo */
+  font-size: inherit;             /* y el 1.5em lo agrandaría */
+}
+
+.encabezado-legado,
+.contenido-legado {
+  max-width: 700px;               /* líneas de unos 60-75 caracteres: se lee mejor */
+  margin: 0 auto;
+  text-align: left;
+}
+
+.encabezado-legado { margin-bottom: 2rem; }
+
+#legado .sobretitulo {
+  font-size: 0.8rem;
+  letter-spacing: 0.15em;
+  color: #f0a5a5;
+}
+
+#legado .bajada-legado { font-size: 1.1rem; }
+
+/* Lo que se llevó: corto y aparte, con mucho aire */
+.se-llevo {
+  background-color: black;
+  border-top: 1px solid rgb(131, 9, 9);
+  border-bottom: 1px solid rgb(131, 9, 9);
+  padding: 3rem 1.5rem;
+  margin: 3rem 0;
+  text-align: center;
+}
+
+.se-llevo p { font-style: italic; font-size: 1.15rem; }
+
+.ensenanza { margin-bottom: 2.5rem; }
+
+/* Evidencia de cada idea */
+#legado .ancla {
+  font-size: 0.9rem;
+  color: #cfcfcf;
+  border-left: 3px solid rgb(245, 0, 0);
+  padding-left: 0.75rem;
+  text-align: left;
+}
+
+.cierre-legado { margin-top: 3rem; }
 
 /* Adaptación para pantallas grandes */
 @media (min-width: 768px) {
