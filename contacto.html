@@ -37,7 +37,7 @@
                         INICIO
                         </a>
                         <ul class="dropdown-menu">
-                        <a class="dropdown-item" href="index.html">INICIO</a> 
+                        <li><a class="dropdown-item" href="index.html">INICIO</a></li>
                         <li><a class="dropdown-item active" href="contacto.html" aria-current="page">CARTAS</a></li>
                         <li><a class="dropdown-item" href="creditos.html">CRÉDITOS</a></li>
 
@@ -107,6 +107,17 @@
     </div>
 
     <p id="mensajeCarta" class="mensaje-carta"></p>
+
+    <!-- Carta escrita (oculta hasta que termina la animación del buzón) -->
+    <div id="cartaEnviada" class="carta-escrita d-none">
+        <p class="carta-saludo">Querido Indio:</p>
+        <p id="cartaTexto" class="carta-cuerpo"></p>
+        <p class="carta-despedida">Con cariño,</p>
+        <p id="cartaFirma" class="carta-firma"></p>
+    </div>
+
+    <!-- Botón para volver al formulario (oculto hasta que aparece la carta) -->
+    <button type="button" id="botonOtraCarta" class="btn d-none">Escribir otra carta</button>
     </section>
 
     <hr class="my-5">

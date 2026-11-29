@@ -139,7 +139,7 @@ a {
     left: 50%;
     width: 180px;
     height: 140px;
-    background-color: rgb(243, 0, 0)    ;
+    background-color: rgb(243, 0, 0);
     border-radius: 6px;
     transform: translateX(-50%);
     z-index: 2;          /* queda DELANTE de la carta */
@@ -198,9 +198,10 @@ a {
     color: #ffffff;
 }
 
-/* Botón "Enviar carta" */
-/* Se usa #botonEnviar para ganarle a la clase .btn de Bootstrap */
-#botonEnviar {
+/* Botones "Enviar carta" y "Escribir otra carta" */
+/* Se usan los id para ganarle a la clase .btn de Bootstrap */
+#botonEnviar,
+#botonOtraCarta {
     background-color: rgb(243, 0, 0);
     border-color: rgb(243, 0, 0);
     color: #ffffff;
@@ -208,15 +209,65 @@ a {
     padding: 10px 24px;
 }
 
-#botonEnviar:hover {
+#botonEnviar:hover,
+#botonOtraCarta:hover {
     background-color: #c0392b;
     border-color: #c0392b;
 }
 
-#zonaCancion a {
-    font-size: 0.9rem;
+/* "Escribir otra carta" va centrado debajo de la carta */
+#botonOtraCarta {
+    display: block;
+    margin: 0 auto 2rem;
 }
 
+
+/* Carta escrita: imita una hoja escrita a máquina */
+.carta-escrita {
+    background-color: #ffffff;
+    color: #2b2b2b;
+    font-family: 'Courier New', Courier, monospace;
+    width: 100%;
+    max-width: 600px;
+    margin: 2rem auto;
+    padding: 40px 45px;
+    border-radius: 3px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.45);
+    text-align: left;
+}
+
+/* Se usa #cartaEnviada para ganarle a las reglas generales de "p" del sitio */
+#cartaEnviada p {
+    color: #2b2b2b;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 1rem;
+    line-height: 1.7;
+    text-align: left;
+}
+
+/* Respeta los saltos de línea (Enter) que escribió el usuario */
+#cartaEnviada .carta-cuerpo {
+    white-space: pre-line;
+    margin: 1.5rem 0;
+}
+
+/* Despedida y firma, alineadas a la derecha */
+#cartaEnviada .carta-despedida,
+#cartaEnviada .carta-firma {
+    text-align: right;
+    margin-bottom: 0;
+}
+
+#cartaEnviada .carta-firma {
+    font-weight: 700;
+}
+
+/* En celular la hoja tiene menos margen interno (va al final, con las demás media queries) */
+@media (max-width: 576px) {
+    .carta-escrita {
+        padding: 25px 20px;
+    }
+}
 /* ---------------------------------------------------- */
 
 /* Reproductor de música */
@@ -266,6 +317,9 @@ a {
     border-color: rgb(243, 0, 0);
 }
 
+#zonaCancion a {
+    font-size: 0.9rem;
+}
 /* ---------------------------------------------------- */
 
 /* Archivo visual (rizoma) */
