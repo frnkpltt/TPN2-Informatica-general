@@ -1,3 +1,8 @@
+
+/* ========================================
+   ESTILOS GENERALES
+======================================== */
+
 /* Fondo general de la página */
 body {
     background-color: rgb(0, 0, 0);
@@ -17,22 +22,11 @@ body > footer {
     padding: 30px;
 }
 
-/* Título principal y menú de navegación */
+/* Título principal */
 h1 {
     font-family: 'New Rocker', cursive;
     font-size: 2.2rem;
     color: rgb(0, 0, 0);
-}
-
-
-.dropdown-menu {
-   background-color: black;
-}
-
-.dropdown-item {
-    color: white;
-    font-family: inherit;
-    font-size: 1rem;
 }
 
 /* Títulos secundarios */
@@ -62,7 +56,106 @@ a {
     font-size: 1.5em;
 }
 
-/* Bloque de párrafos e imagen: Mobile First */
+
+/* ========================================
+   NAVEGACIÓN
+======================================== */
+
+.dropdown-menu {
+    background-color: black;
+}
+
+.dropdown-item {
+    color: white;
+    font-family: inherit;
+    font-size: 1rem;
+}
+
+.navbar .nav-link.active {
+    color: white;
+    border-bottom: 2px solid white;
+}
+
+.navbar .dropdown-item.active {
+    background-color: rgb(243, 0, 0);
+    color: white;
+}
+
+
+/* ========================================
+   INICIO
+======================================== */
+
+/* Imagen de portada */
+.imagen-portada {
+    width: 100%;
+}
+
+.imagen-portada img {
+    display: block;
+    width: 100%;
+    max-width: 430px;
+    height: auto;
+    margin: 0 auto;
+}
+
+/* Bloques de recorrido musical y cultura ricotera */
+#bloquesInicio {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.tarjetas-inicio {
+    align-items: stretch;
+}
+
+.tarjeta-inicio {
+    display: block;
+    width: 100%;
+    height: 100%;
+    text-decoration: none;
+    border: 2px solid rgb(243, 0, 0);
+    border-radius: 8px;
+    padding: 10px;
+    transition: transform 0.3s ease;
+}
+
+.tarjeta-inicio img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.tarjeta-inicio h3 {
+    color: rgb(243, 0, 0);
+    font-family: 'Milonga', cursive;
+    font-size: 1.3rem;
+    margin-top: 10px;
+}
+
+.tarjeta-inicio p {
+    font-size: 1rem;
+}
+
+.tarjeta-inicio:hover {
+    transform: scale(1.04);
+    z-index: 2;
+}
+
+.tarjeta-inicio:active {
+    background-color: rgb(243, 0, 0);
+    border-color: white;
+}
+
+.tarjeta-inicio:active h3,
+.tarjeta-inicio:active p {
+    color: white;
+}
+
+/* Bloque de párrafos e imagen */
 #bloque {
     display: flex;
     flex-direction: column;
@@ -70,23 +163,20 @@ a {
     gap: 20px;
 }
 
-/* Contenedor de los párrafos */
 #bloque > div {
     width: 100%;
 }
 
-/* Imagen */
 #bloque img {
     max-width: 100%;
     height: auto;
 }
 
 
-/* ------------------------------------------------------------------- */
+/* ========================================
+   CARTA AL INDIO
+======================================== */
 
-/* ===== Carta al Indio ===== */
-
-/* Escenario de la animación: todo se posiciona adentro */
 .escena-buzon {
     position: relative;
     width: 260px;
@@ -94,7 +184,6 @@ a {
     margin: 2rem auto;
 }
 
-/* La carta (sobre) */
 .carta {
     position: absolute;
     top: 0;
@@ -105,11 +194,10 @@ a {
     border: 1px solid #b8ad80;
     border-radius: 3px;
     transform: translateX(-50%);
-    z-index: 1;          /* queda DETRÁS del buzón */
-    opacity: 0;          /* invisible hasta que arranca la animación */
+    z-index: 1;
+    opacity: 0;
 }
 
-/* Solapa del sobre: un triángulo hecho con bordes */
 .carta::before {
     content: '';
     position: absolute;
@@ -120,19 +208,32 @@ a {
     border-top: 32px solid #e6d9a8;
 }
 
-/* Cuando JS le agrega la clase "enviando", arranca la animación */
 .carta.enviando {
     animation: meterCarta 1.8s ease-in forwards;
 }
 
 @keyframes meterCarta {
-    0%   { transform: translate(-50%, -40px) rotate(-8deg); opacity: 0; }
-    20%  { transform: translate(-50%, 0) rotate(0deg); opacity: 1; }
-    50%  { transform: translate(-50%, 30px); opacity: 1; }    /* se frena sobre la ranura */
-    100% { transform: translate(-50%, 180px); opacity: 1; }   /* baja y queda escondida detrás del buzón */
+    0% {
+        transform: translate(-50%, -40px) rotate(-8deg);
+        opacity: 0;
+    }
+
+    20% {
+        transform: translate(-50%, 0) rotate(0deg);
+        opacity: 1;
+    }
+
+    50% {
+        transform: translate(-50%, 30px);
+        opacity: 1;
+    }
+
+    100% {
+        transform: translate(-50%, 180px);
+        opacity: 1;
+    }
 }
 
-/* El buzón */
 .buzon {
     position: absolute;
     bottom: 80px;
@@ -142,11 +243,10 @@ a {
     background-color: rgb(243, 0, 0);
     border-radius: 6px;
     transform: translateX(-50%);
-    z-index: 2;          /* queda DELANTE de la carta */
+    z-index: 2;
     box-shadow: 0 6px 18px rgba(0, 0, 0, 0.45);
 }
 
-/* La ranura, justo en el borde de arriba */
 .ranura {
     position: absolute;
     top: -5px;
@@ -158,7 +258,6 @@ a {
     transform: translateX(-50%);
 }
 
-/* La banderita: empieza bajada (acostada) */
 .bandera {
     position: absolute;
     top: 20px;
@@ -171,12 +270,10 @@ a {
     transition: transform 0.4s;
 }
 
-/* Cuando JS le agrega "levantada", se para */
 .bandera.levantada {
     transform: rotate(0deg);
 }
 
-/* Poste del buzón */
 .poste {
     position: absolute;
     bottom: 0;
@@ -192,14 +289,10 @@ a {
     font-size: 1.1rem;
 }
 
-/* Etiquetas "Tu nombre" y "Tu carta" en blanco */
-/* Se usa #formularioCarta para ganarle a las reglas generales del sitio */
 #formularioCarta label {
     color: #ffffff;
 }
 
-/* Botones "Enviar carta" y "Escribir otra carta" */
-/* Se usan los id para ganarle a la clase .btn de Bootstrap */
 #botonEnviar,
 #botonOtraCarta {
     background-color: rgb(243, 0, 0);
@@ -215,14 +308,11 @@ a {
     border-color: #c0392b;
 }
 
-/* "Escribir otra carta" va centrado debajo de la carta */
 #botonOtraCarta {
     display: block;
     margin: 0 auto 2rem;
 }
 
-
-/* Carta escrita: imita una hoja escrita a máquina */
 .carta-escrita {
     background-color: #ffffff;
     color: #2b2b2b;
@@ -236,7 +326,6 @@ a {
     text-align: left;
 }
 
-/* Se usa #cartaEnviada para ganarle a las reglas generales de "p" del sitio */
 #cartaEnviada p {
     color: #2b2b2b;
     font-family: 'Courier New', Courier, monospace;
@@ -245,13 +334,11 @@ a {
     text-align: left;
 }
 
-/* Respeta los saltos de línea (Enter) que escribió el usuario */
 #cartaEnviada .carta-cuerpo {
     white-space: pre-line;
     margin: 1.5rem 0;
 }
 
-/* Despedida y firma, alineadas a la derecha */
 #cartaEnviada .carta-despedida,
 #cartaEnviada .carta-firma {
     text-align: right;
@@ -262,15 +349,10 @@ a {
     font-weight: 700;
 }
 
-/* En celular la hoja tiene menos margen interno (va al final, con las demás media queries) */
-@media (max-width: 576px) {
-    .carta-escrita {
-        padding: 25px 20px;
-    }
-}
-/* ---------------------------------------------------- */
 
-/* Reproductor de música */
+/* ========================================
+   REPRODUCTOR DE MÚSICA
+======================================== */
 
 .contenedor-tv {
     position: relative;
@@ -297,8 +379,8 @@ a {
 
 #botonInicio {
     position: absolute;
-    top: 41%;        /* top + height/2 */
-    left: 49%;       /* left + width/2 */
+    top: 41%;
+    left: 49%;
     transform: translate(-50%, -50%);
     z-index: 2;
 }
@@ -308,11 +390,10 @@ a {
     background-color: black;
     color: white;
     border-color: rgb(243, 0, 0);
-    
 }
 
 #botonOtra:hover {
-    background-color:  white;
+    background-color: white;
     color: black;
     border-color: rgb(243, 0, 0);
 }
@@ -320,248 +401,278 @@ a {
 #zonaCancion a {
     font-size: 0.9rem;
 }
-/* ---------------------------------------------------- */
 
-/* Archivo visual (rizoma) */
+
+/* ========================================
+   ARCHIVO VISUAL
+======================================== */
+
 #rizoma {
-  height: 60vh;
-  padding: 0;
+    height: 60vh;
+    padding: 0;
 }
 
 #rizoma canvas {
-  display: block;   /* sin esto queda un espacio fantasma debajo del canvas */
+    display: block;
 }
 
-/* Archivo visual: ficha */
-.ficha {
-  text-align: left;               /* el body centra todo; un texto largo se lee mejor alineado a la izquierda */
+.intro-archivo p {
+    font-size: 1rem;
 }
 
-.ficha .offcanvas-title {
-  color: white;                   /* el h2 global es bordó: sobre fondo oscuro casi no se ve */
+.intro-archivo h2 {
+    color: rgb(243, 0, 0);
 }
 
-.ficha p {
-  font-size: 1rem;                /* el 80% global es chico para leer una historia */
+#comoFunciona {
+    text-align: left;
+    margin-top: 1rem;
 }
 
-.ficha a {
-  color: #f0a5a5;                 /* el negro global sería invisible acá */
-  font-size: inherit;             /* y el 1.5em lo haría enorme */
+/* Botones del archivo */
+.btn.btn-archivo {
+    --bs-btn-color: white;
+    --bs-btn-bg: black;
+    --bs-btn-border-color: rgb(243, 0, 0);
+
+    --bs-btn-hover-color: black;
+    --bs-btn-hover-bg: white;
+    --bs-btn-hover-border-color: white;
+
+    --bs-btn-active-color: black;
+    --bs-btn-active-bg: white;
+    --bs-btn-active-border-color: white;
 }
 
-.ficha figure img {
-  margin-bottom: 0.5rem;
-}
-
-.intro-archivo p { font-size: 1rem; }
-.intro-archivo h2 {color: rgb(rgb(243, 0, 0) green blue / alpha);}
-#comoFunciona { text-align: left; margin-top: 1rem; }
-
-/* Archivo visual: vista de lista */
+/* Piezas del archivo */
 .pieza {
-  position: relative;
-  display: block;
-  width: 100%;
-  padding: 0;
-  text-align: left;
-  color: white;                          /* el body global es negro */
-  background-color: black;
-  border: 2px solid rgb(243, 0, 0);      /* sin visitar: bordó, como los puntos rojos */
-  overflow: hidden;
+    position: relative;
+    display: block;
+    width: 100%;
+    padding: 0;
+    text-align: left;
+    color: white;
+    background-color: black;
+    border: 2px solid rgb(243, 0, 0);
+    overflow: hidden;
 }
 
-.pieza.visitada { border-color: white; }  /* visitada: blanco, como en la esfera */
+.pieza.visitada {
+    border-color: white;
+}
 
 .pieza img {
-  display: block;
-  width: 100%;
-  aspect-ratio: 1 / 1;                   /* todas cuadradas, como las tapas de álbumes */
-  object-fit: cover;
+    display: block;
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
 }
 
 .pieza-titulo,
-.pieza-fecha { display: block; padding: 0.25rem 0.5rem; }
-.pieza-titulo { font-weight: bold; font-size: 0.9rem; }
-.pieza-fecha { font-size: 0.8rem; padding-bottom: 0.5rem; }
+.pieza-fecha {
+    display: block;
+    padding: 0.25rem 0.5rem;
+}
+
+.pieza-titulo {
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+
+.pieza-fecha {
+    font-size: 0.8rem;
+    padding-bottom: 0.5rem;
+}
 
 .pieza-video {
-  position: absolute;
-  top: 0.5rem;
-  left: 0.5rem;
-  padding: 0 0.4rem;
-  font-size: 0.8rem;
-  background-color: rgba(0, 0, 0, 0.8);
+    position: absolute;
+    top: 0.5rem;
+    left: 0.5rem;
+    padding: 0 0.4rem;
+    font-size: 0.8rem;
+    background-color: rgba(0, 0, 0, 0.8);
 }
 
-.pieza:focus-visible { outline: 3px solid white; outline-offset: 2px; }
-
-/* Archivo visual: botones */
-.btn.btn-archivo {
-  --bs-btn-color: white;
-  --bs-btn-bg: black;
-  --bs-btn-border-color: rgb(243, 0, 0);
-
-  --bs-btn-hover-color: black;
-  --bs-btn-hover-bg: white;
-  --bs-btn-hover-border-color: white;
-
-  --bs-btn-active-color: black;
-  --bs-btn-active-bg: white;
-  --bs-btn-active-border-color: white;
+.pieza:focus-visible {
+    outline: 3px solid white;
+    outline-offset: 2px;
 }
 
-/* Créditos */
-.creditos h2 { color: rgb(243, 0, 0); }          /* más contraste que el bordó sobre fondo oscuro */
+/* Ficha emergente */
+.ficha {
+    text-align: left;
+}
+
+.ficha .offcanvas-title {
+    color: white;
+}
+
+.ficha p {
+    font-size: 1rem;
+}
+
+.ficha a {
+    color: #f0a5a5;
+    font-size: inherit;
+}
+
+.ficha figure img {
+    margin-bottom: 0.5rem;
+}
+
+
+/* ========================================
+   CRÉDITOS
+======================================== */
+
+.creditos h2 {
+    color: rgb(243, 0, 0);
+}
 
 .creditos dt,
 .creditos dd {
-  color: rgb(255, 255, 255);                                  /* el body global es negro */
-  text-align: left;
-  font-size: 1rem;
+    color: rgb(255, 255, 255);
+    text-align: left;
+    font-size: 1rem;
 }
 
 .integrante {
-  border: 2px solid rgb(243, 0, 0);
-  border-radius: 8px;
-  padding: 1rem;
+    border: 2px solid rgb(243, 0, 0);
+    border-radius: 8px;
+    padding: 1rem;
 }
 
 .integrante h3 {
-  font-family: 'Milonga', cursive;
-  color: rgb(243, 0, 0);
+    font-family: 'Milonga', cursive;
+    color: rgb(243, 0, 0);
 }
 
 .integrante p {
-  font-size: 1rem;
-  text-align: left;
+    font-size: 1rem;
+    text-align: left;
 }
 
 .integrante img {
-  width: 100%;
-  max-width: 220px;
-  aspect-ratio: 1 / 1;
-  object-fit: cover;
-  border-radius: 6px;
+    width: 100%;
+    max-width: 220px;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 6px;
 }
 
 .integrante a {
-  color: #f0a5a5;                                /* el negro global sería invisible acá */
-  font-size: inherit;                            /* y el 1.5em lo haría enorme */
+    color: #f0a5a5;
+    font-size: inherit;
 }
 
 .creditos details {
-  border-bottom: 1px solid rgb(243, 0, 0);
-  padding: 0.5rem 0;
+    border-bottom: 1px solid rgb(243, 0, 0);
+    padding: 0.5rem 0;
 }
 
 .creditos summary {
-  color: rgb(255, 255, 255);
-  text-align: left;
-  font-size: 1rem;
-  cursor: pointer;
+    color: rgb(255, 255, 255);
+    text-align: left;
+    font-size: 1rem;
+    cursor: pointer;
 }
 
-/* Legado */
-#legado h2 { color: rgb(245, 0, 0); }
+
+/* ========================================
+   LEGADO
+======================================== */
+
+#legado h2 {
+    color: rgb(245, 0, 0);
+}
 
 #legado h3 {
-  font-family: 'Milonga', cursive;
-  color: rgb(245, 0, 0);
+    font-family: 'Milonga', cursive;
+    color: rgb(245, 0, 0);
 }
 
 #legado h4 {
-  font-family: 'Milonga', cursive;
-  color: white;
-  font-size: 1.2rem;
+    font-family: 'Milonga', cursive;
+    color: white;
+    font-size: 1.2rem;
 }
 
-#legado p { font-size: 1rem; }
+#legado p {
+    font-size: 1rem;
+}
 
 #legado a {
-  color: #f0a5a5;                 /* el negro global sería invisible sobre el fondo */
-  font-size: inherit;             /* y el 1.5em lo agrandaría */
+    color: #f0a5a5;
+    font-size: inherit;
 }
 
 .encabezado-legado,
 .contenido-legado {
-  max-width: 700px;               /* líneas de unos 60-75 caracteres: se lee mejor */
-  margin: 0 auto;
-  text-align: left;
+    max-width: 700px;
+    margin: 0 auto;
+    text-align: left;
 }
 
-.encabezado-legado { margin-bottom: 2rem; }
+.encabezado-legado {
+    margin-bottom: 2rem;
+}
 
 #legado .sobretitulo {
-  font-size: 0.8rem;
-  letter-spacing: 0.15em;
-  color: #f0a5a5;
+    font-size: 0.8rem;
+    letter-spacing: 0.15em;
+    color: #f0a5a5;
 }
 
-#legado .bajada-legado { font-size: 1.1rem; }
+#legado .bajada-legado {
+    font-size: 1.1rem;
+}
 
-/* Lo que se llevó: corto y aparte, con mucho aire */
 .se-llevo {
-  background-color: black;
-  border-top: 1px solid rgb(131, 9, 9);
-  border-bottom: 1px solid rgb(131, 9, 9);
-  padding: 3rem 1.5rem;
-  margin: 3rem 0;
-  text-align: center;
+    background-color: black;
+    border-top: 1px solid rgb(131, 9, 9);
+    border-bottom: 1px solid rgb(131, 9, 9);
+    padding: 3rem 1.5rem;
+    margin: 3rem 0;
+    text-align: center;
 }
 
-.se-llevo p { font-style: italic; font-size: 1.15rem; }
+.se-llevo p {
+    font-style: italic;
+    font-size: 1.15rem;
+}
 
-.ensenanza { margin-bottom: 2.5rem; }
+.ensenanza {
+    margin-bottom: 2.5rem;
+}
 
-/* Evidencia de cada idea */
 #legado .ancla {
-  font-size: 0.9rem;
-  color: #cfcfcf;
-  border-left: 3px solid rgb(245, 0, 0);
-  padding-left: 0.75rem;
-  text-align: left;
+    font-size: 0.9rem;
+    color: #cfcfcf;
+    border-left: 3px solid rgb(245, 0, 0);
+    padding-left: 0.75rem;
+    text-align: left;
 }
 
-.cierre-legado { margin-top: 3rem; }
-
-/* Adaptación para pantallas grandes */
-@media (min-width: 768px) {
-    #bloque {
-        flex-direction: row;
-        align-items: flex-start;
-        gap: 30px;
-    }
-
-    #bloque > div {
-        flex: 2;
-    }
-
-    #bloque img {
-        flex: 1;
-        width: 100%;
-        max-width: 300px;
-    }
-    #rizoma { height: 75vh;}
+.cierre-legado {
+    margin-top: 3rem;
 }
 
-/* ---------------------------------------------------- */
 
-/* Línea de tiempo */
+/* ========================================
+   LÍNEA DE TIEMPO
+======================================== */
 
 .hoja {
-    background-color: #ffffff;           /* blanco */
-    color: #2b2b2b;                      /* texto oscuro, para que se lea */
-    font-family: 'Courier New', Courier, monospace;   /* tipografía de máquina de escribir */
-
+    background-color: #ffffff;
+    color: #2b2b2b;
+    font-family: 'Courier New', Courier, monospace;
     width: 100%;
     max-width: 700px;
     min-height: 500px;
     margin: 0 auto;
     padding: 40px 50px;
-
     border-radius: 3px;
-    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.45);   /* sombra: la hoja "flota" sobre el fondo */
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.45);
 }
 
 .hoja h3 {
@@ -573,12 +684,6 @@ a {
 .hoja p {
     font-size: 1rem;
     line-height: 1.6;
-}
-
-@media (max-width: 576px) {
-    .hoja {
-        padding: 25px 20px;
-    }
 }
 
 .hito {
@@ -599,7 +704,7 @@ a {
     margin: 0 auto 1rem;
 }
 
-/* Botonera fija de la línea de tiempo (⏯ y ⏩) */
+/* Botonera del recorrido */
 #botoneraRecorrido {
     position: fixed;
     bottom: 20px;
@@ -630,13 +735,29 @@ a {
     background-color: rgb(243, 0, 0);
 }
 
-/* ⏯ cuando el recorrido está pausado: cambia de color para que se note */
 #botoneraRecorrido button.pausado {
     background-color: #f4ecc8;
     color: #1e1e1e;
 }
 
-/* ---------------------------------------------------- */
+
+/* ========================================
+   ÁLBUMES
+======================================== */
+
+/* Filtros de álbumes: permite que los botones
+   pasen a otra línea cuando no entran en celular */
+.btn-group[aria-label="Filtrar álbumes por banda"] {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    width: 100%;
+}
+
+.btn-group[aria-label="Filtrar álbumes por banda"] .btn {
+    border-radius: 6px;
+}
 
 /* Ventana emergente de los álbumes */
 #modalAlbum .modal-content {
@@ -669,104 +790,103 @@ a {
     height: auto;
 }
 
-/* ---------------------------------------------------- */
 
-/* Inicio: recorrido musical y cultura ricotera */
+/* ========================================
+   ENSAYO
+======================================== */
 
-/* Mobile first */
-#bloquesInicio {
-    display: flex;
-    flex-direction: column;
-    gap: 20px;
-}
-
-/* Adaptación para pantallas grandes */
-@media (min-width: 768px) {
-    #bloquesInicio {
-        flex-direction: row;
-        align-items: stretch;
-        gap: 20px;
-    }
-
-    #bloquesInicio section {
-        flex: 1;
-        width: 50%;
-    }
-}
-/* Tarjetas de acceso de la página de inicio */
-
-.tarjetas-inicio {
-    align-items: stretch;
-}
-
-.tarjeta-inicio {
-    display: block;
-    width: 100%;
-    height: 100%;
-    text-decoration: none;
-}
-
-.tarjeta-inicio img {
-    display: block;
-    width: 100%;
-    aspect-ratio: 1 / 1;
-    object-fit: cover;
-}
-
-.tarjeta-inicio h3 {
+/* Bloques del ensayo */
+.bloque-ensayo {
     color: rgb(243, 0, 0);
     font-family: 'Milonga', cursive;
-    font-size: 1.3rem;
-    margin-top: 10px;
 }
 
-.tarjeta-inicio p {
-    font-size: 1rem;
-}
-/* Bordes y efectos de las tarjetas de inicio */
-
-.tarjeta-inicio {
-    border: 2px solid rgb(243, 0, 0);
+/* Tarjeta principal */
+#tarjetaEnsayo {
+    background-color: rgb(0, 0, 0);
+    color: rgb(255, 255, 255);
+    border: 2px solid rgb(243, 0, 0) !important;
     border-radius: 8px;
-    padding: 10px;
-    transition: transform 0.3s ease;
+    max-width: 850px;
+    margin: 30px auto;
+    text-align: center;
 }
 
-/* Imágenes ligeramente redondeadas */
-.tarjeta-inicio img {
-    border-radius: 6px;
+/* Espaciado interno */
+#tarjetaEnsayo .card-body {
+    padding: 30px;
+}
+
+/* Título de cada apartado */
+#tituloApartado {
+    font-family: 'Milonga', cursive;
+    color: #ff0000 !important;
+    font-size: 1.8rem;
+    margin-bottom: 25px;
+}
+
+/* Contador de apartados */
+#numeroApartado {
+    font-family: 'Arvo', serif;
+    color: #ff0000 !important;
+    font-size: 0.9rem;
+    letter-spacing: 2px;
+}
+
+/* Subtítulos dentro de los apartados */
+#textoApartado h3,
+#textoApartado h4 {
+    font-family: 'Milonga', cursive;
+    color: rgb(243, 0, 0);
+    font-size: 1.3rem;
+    margin-top: 25px;
+    margin-bottom: 15px;
+}
+
+/* Párrafos */
+#textoApartado p {
+    color: rgb(255, 255, 255);
+    font-family: 'Barlow', sans-serif;
+    font-size: 1rem;
+    line-height: 1.8;
+    text-align: left;
+}
+
+/* Flechas */
+#tarjetaEnsayo button {
+    background-color: rgb(0, 0, 0);
+    color: rgb(243, 0, 0);
+    border: 1px solid rgb(243, 0, 0);
+    border-radius: 50%;
+    width: 42px;
+    height: 42px;
+    padding: 0;
+    font-size: 1.2rem;
+    transition: 0.3s;
 }
 
 /* Efecto al pasar el mouse */
-.tarjeta-inicio:hover {
-    transform: scale(1.04);
-    z-index: 2;
-}
-/* Cambio de color al hacer click */
-.tarjeta-inicio:active {
+#tarjetaEnsayo button:hover:not(:disabled) {
     background-color: rgb(243, 0, 0);
-    border-color: white;
+    color: rgb(255, 255, 255);
 }
 
-.tarjeta-inicio:active h3,
-.tarjeta-inicio:active p {
-    color: white;
-}
-/* Página activa en el menú */
-.navbar .nav-link.active {
-    color: white;
-    border-bottom: 2px solid white;
+/* Flechas desactivadas */
+#tarjetaEnsayo button:disabled {
+    opacity: 0.25;
+    cursor: not-allowed;
 }
 
-.navbar .dropdown-item.active {
-    background-color: rgb(243, 0, 0);
-    color: white;
+/* Ocultamos el título repetido dentro del contenido */
+#textoApartado > h3:first-child {
+    display: none;
 }
 
-/* ---------------------------------------------------- */
 
-/* Footer */
-/* Se usa #piePagina para ganarle a Bootstrap y a las reglas generales del sitio */
+/* ========================================
+   FOOTER
+======================================== */
+
 #piePagina {
     background-color: #1e1e1e;
     color: #ffffff;
@@ -781,12 +901,11 @@ a {
     max-width: 300px;
 }
 
-/* Títulos de cada lista: Inicio, Historia, Visual */
 #piePagina h3 {
     color: #ffffff;
     font-size: 1rem;
     font-weight: 700;
-    text-transform: uppercase;   /* en mayúsculas, como en el menú */
+    text-transform: uppercase;
     padding-bottom: 6px;
     margin-bottom: 12px;
     border-bottom: 2px solid rgb(243, 0, 0);
@@ -803,18 +922,65 @@ a {
     color: rgb(243, 0, 0);
 }
 
-.bloque-ensayo { color: rgb(243, 0, 0);
-  font-family: 'Milonga', cursive; }
-  
-  /* Imagen de portada de Inicio */
-.imagen-portada {
-    width: 100%;
+
+/* ========================================
+   ADAPTACIÓN PARA PANTALLAS GRANDES
+======================================== */
+
+@media (min-width: 768px) {
+
+    /* Bloque de párrafos e imagen */
+    #bloque {
+        flex-direction: row;
+        align-items: flex-start;
+        gap: 30px;
+    }
+
+    #bloque > div {
+        flex: 2;
+    }
+
+    #bloque img {
+        flex: 1;
+        width: 100%;
+        max-width: 300px;
+    }
+
+    /* Altura de la esfera del archivo visual */
+    #rizoma {
+        height: 75vh;
+    }
+
+    /* Bloques de Inicio */
+    #bloquesInicio {
+        flex-direction: row;
+        align-items: stretch;
+        gap: 20px;
+    }
+
+    #bloquesInicio section {
+        flex: 1;
+        width: 50%;
+    }
 }
 
-.imagen-portada img {
-    display: block;
-    width: 100%;
-    max-width: 430px;
-    height: auto;
-    margin: 0 auto;
+
+/* ========================================
+   ADAPTACIÓN PARA CELULARES
+======================================== */
+
+@media (max-width: 576px) {
+
+    /* Tarjeta del ensayo */
+    #tarjetaEnsayo .card-body {
+        padding: 20px 15px;
+    }
+
+    #tituloApartado {
+        font-size: 1.5rem;
+    }
+
+    #textoApartado p {
+        font-size: 0.95rem;
+    }
 }
