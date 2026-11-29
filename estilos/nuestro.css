@@ -656,6 +656,16 @@ a {
 .cierre-legado {
     margin-top: 3rem;
 }
+/* Legado: galería de la despedida */
+.galeria-despedida { margin: 3rem 0; }
+
+#carruselDespedida .carousel-item img {
+  height: 60vh;
+  object-fit: contain;          /* se ve la foto entera, sin recortar */
+  background-color: black;
+}
+
+
 
 
 /* ========================================

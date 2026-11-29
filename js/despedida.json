@@ -1,0 +1,81 @@
+{
+  "fotos": [
+    {
+      "id": "d01",
+      "src": "img/despedida/1.jpg",
+      "alt": "Descripción de lo que se ve en la foto"
+    },
+    {
+      "id": "d01",
+      "src": "img/despedida/2.jpg",
+      "alt": "Descripción de lo que se ve en la foto"
+    },
+    {
+      "id": "d01",
+      "src": "img/despedida/3.jpg",
+      "alt": "Descripción de lo que se ve en la foto"
+    },
+    {
+      "id": "d01",
+      "src": "img/despedida/5.jpg",
+      "alt": "Descripción de lo que se ve en la foto"
+    },
+    {
+      "id": "d01",
+      "src": "img/despedida/6.jpg",
+      "alt": "Descripción de lo que se ve en la foto"
+    },
+    {
+      "id": "d01",
+      "src": "img/despedida/7.jpg",
+      "alt": "Descripción de lo que se ve en la foto"
+    },
+    {
+      "id": "d01",
+      "src": "img/despedida/8.jpg",
+      "alt": "Descripción de lo que se ve en la foto"
+    },
+    {
+      "id": "d01",
+      "src": "img/despedida/9.jpg",
+      "alt": "Descripción de lo que se ve en la foto"
+    },
+    {
+      "id": "d01",
+      "src": "img/despedida/10.jpg",
+      "alt": "Descripción de lo que se ve en la foto"
+    },
+    {
+      "id": "d01",
+      "src": "img/despedida/11.jpg",
+      "alt": "Descripción de lo que se ve en la foto"
+    },
+    {
+      "id": "d01",
+      "src": "img/despedida/12.jpg",
+      "alt": "Descripción de lo que se ve en la foto"
+    },
+    {
+      "id": "d01",
+      "src": "img/despedida/13.jpg",
+      "alt": "Descripción de lo que se ve en la foto"
+    },
+    {
+      "id": "d01",
+      "src": "img/despedida/14.jpg",
+      "alt": "Descripción de lo que se ve en la foto"
+    },
+    {
+      "id": "d01",
+      "src": "img/despedida/15.jpg",
+      "alt": "Descripción de lo que se ve en la foto"
+    },
+    {
+      "id": "d01",
+      "src": "img/despedida/16.jpg",
+      "alt": "Descripción de lo que se ve en la foto"
+
+    }
+
+  ]
+}
