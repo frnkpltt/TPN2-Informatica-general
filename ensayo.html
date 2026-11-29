@@ -25,64 +25,70 @@
 
     <!-- ENCABEZADO Y NAVEGACIÓN -->
     <header>
-    <nav class="navbar navbar-expand-lg">
-        <div class="container-fluid">
+        <nav class="navbar navbar-expand-lg">
+            <div class="container-fluid">
 
-            <h1>Ensayo</h1>
+                <h1>Ladrón de mi cerebro</h1>
 
-            <button class="navbar-toggler" type="button"
-                data-bs-toggle="collapse"
-                data-bs-target="#menuPrincipal"
-                aria-controls="menuPrincipal"
-                aria-expanded="false"
-                aria-label="Abrir menú">
-                <span class="navbar-toggler-icon"></span>
-            </button>
+                <button class="navbar-toggler" type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#menuPrincipal"
+                    aria-controls="menuPrincipal"
+                    aria-expanded="false"
+                    aria-label="Abrir menú">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
 
-            <div class="collapse navbar-collapse" id="menuPrincipal">
-                <ul class="navbar-nav ms-auto">
+                <div class="collapse navbar-collapse" id="menuPrincipal">
+                    <ul class="navbar-nav ms-auto">
 
-                    <li class="nav-item dropdown">
-                       <a class="nav-link dropdown-toggle" href="#"
-                       role="button" data-bs-toggle="dropdown">
-                        INICIO
-                        </a>
-                        <ul class="dropdown-menu">
-                        <a class="dropdown-item " href="index.html">INICIO</a> 
-                        <li><a class="dropdown-item" href="contacto.html">CARTAS</a></li>
-                        <li><a class="dropdown-item" href="creditos.html">CRÉDITOS</a></li>
+                        <!-- INICIO -->
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#"
+                                role="button" data-bs-toggle="dropdown">
+                                INICIO
+                            </a>
 
-                        </ul>
-                    </li>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="index.html">INICIO</a></li>
+                                <li><a class="dropdown-item" href="contacto.html">FORO</a></li>
+                                <li><a class="dropdown-item" href="creditos.html">CRÉDITOS</a></li>
+                            </ul>
+                        </li>
 
-                    <li class="nav-item dropdown">
-                        <a class="nav-link dropdown-toggle active" href="#"
-                            role="button" data-bs-toggle="dropdown"  aria-current="page">
-                            HISTORIA
-                        </a>
-                        <ul class="dropdown-menu">
-                            <li><a class="dropdown-item" href="linea-de-tiempo.html">LÍNEA DE TIEMPO</a></li>
-                            <li><a class="dropdown-item active" href="ensayo.html"  aria-current="page">ENSAYO</a></li>
-                            <li><a class="dropdown-item" href="fallecimiento.html">FALLECIMIENTO</a></li>
-                        </ul>
-                    </li>
+                        <!-- HISTORIA -->
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle active" href="#"
+                                role="button" data-bs-toggle="dropdown"
+                                aria-current="page">
+                                HISTORIA
+                            </a>
 
-                    <li class="nav-item dropdown">
-                        <a class="nav-link dropdown-toggle" href="#"
-                            role="button" data-bs-toggle="dropdown">
-                            VISUAL
-                        </a>
-                        <ul class="dropdown-menu">
-                            <li><a class="dropdown-item" href="albumes.html">ÁLBUMES</a></li>
-                            <li><a class="dropdown-item" href="historia-visual.html">VISUAL</a></li>
-                            <li><a class="dropdown-item" href="reproductor.html">REPRODUCTOR</a></li>
-                        </ul>
-                    </li>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="linea-de-tiempo.html">LÍNEA DE TIEMPO</a></li>
+                                <li><a class="dropdown-item active" href="ensayo.html" aria-current="page">ENSAYO</a></li>
+                                <li><a class="dropdown-item" href="fallecimiento.html">FALLECIMIENTO</a></li>
+                            </ul>
+                        </li>
 
-                </ul>
+                        <!-- VISUAL -->
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#"
+                                role="button" data-bs-toggle="dropdown">
+                                VISUAL
+                            </a>
+
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="albumes.html">ÁLBUMES</a></li>
+                                <li><a class="dropdown-item" href="historia-visual.html">VISUAL</a></li>
+                                <li><a class="dropdown-item" href="reproductor.html">REPRODUCTOR</a></li>
+                            </ul>
+                        </li>
+
+                    </ul>
+                </div>
             </div>
-        </div>
-    </nav>
+        </nav>
     </header>
 
 
@@ -91,101 +97,190 @@
 
         <section id="ensayo">
 
+            <!-- ENCABEZADO DEL ENSAYO -->
             <div class="encabezado-ensayo">
-                <p>UNA REFLEXIÓN SOBRE EL FENÓMENO CULTURAL</p>
 
-                <h2>Más allá de la música: la construcción de un fenómeno cultural</h2>
+                <p>UNA REFLEXIÓN SOBRE EL FENÓMENO RICOTERO</p>
+
+                <h2>Más allá de la música: una comunidad que trasciende a sus protagonistas</h2>
+
+                <p class="bajada-ensayo">
+                    ¿Qué sucede cuando una obra continúa teniendo sentido incluso cuando quienes la crearon ya no están?
+                </p>
+
             </div>
+
 
             <article class="contenido-ensayo">
 
                 <!-- INTRODUCCIÓN -->
-                <div class="bloque-ensayo">
+                <div class="introduccion-ensayo">
 
                     <h3>Introducción</h3>
 
                     <p>
-                        La importancia de un artista suele medirse a partir de su obra, su trayectoria y la influencia que tiene sobre otros músicos. Sin embargo, existen fenómenos culturales que no pueden explicarse únicamente desde esos aspectos. El caso del Indio Solari permite pensar justamente en eso: ¿qué sucede cuando una producción artística deja de ser solamente algo que se escucha y comienza a formar parte de la identidad de quienes se relacionan con ella?
+                        El 7 de marzo de 2009, unos doscientos seguidores marcharon en procesión hasta el Obelisco, lo ocuparon, cantaron y se sacaron fotos, años después de que Patricio Rey y sus Redonditos de Ricota se hubiera disuelto (Aliano, 2017, p. 160). El episodio podría leerse como un capricho espontáneo, pero detrás de él había una red de organización y disputas internas sobre el sentido de la comunidad y sobre qué significaba ser seguidor.
                     </p>
 
                     <p>
-                        Su figura y su obra generaron un vínculo que excede la relación habitual entre un artista y su público. Alrededor de sus canciones se construyeron interpretaciones, identificaciones y formas de pertenencia que permiten entender su importancia desde una dimensión cultural más amplia.
+                        ¿Qué clase de obra puede seguir ocurriendo cuando quienes la hicieron ya no están? Sostenemos que el fenómeno ricotero perdura porque el sentido de su obra nunca estuvo del todo en manos de sus autores. El público fue coautor de la experiencia a través del ritual del recital y, además, interpretó los mensajes por su cuenta. De este modo, una comunidad pudo formarse y reproducirse sin depender exclusivamente de su centro cultural.
+                    </p>
+
+                    <p>
+                        Esta hipótesis recupera una perspectiva que desplaza el foco de la intención del autor hacia la recepción. Barthes (1967) planteó que la unidad de un texto no está en su origen, sino en su destino: quien lo lee. Por su parte, Hall (1980) sostuvo que los mensajes no tienen un sentido completamente fijado por quien los emite, sino que las audiencias los decodifican desde sus propias posiciones sociales.
+                    </p>
+
+                    <p>
+                        El caso ricotero permite pensar estas ideas a partir de tres aspectos: el recital como espacio de participación, las apropiaciones que el público realiza de los mensajes y la continuidad de la comunidad cuando falta su centro.
                     </p>
 
                 </div>
 
-                <!-- DESARROLLO 1 -->
+
+                <!-- PRIMER APARTADO -->
                 <div class="bloque-ensayo">
 
-                    <h3>Una obra abierta a múltiples interpretaciones</h3>
+                    <h3>El recital como ritual compartido</h3>
 
                     <p>
-                        Una de las características de la obra del Indio Solari es la posibilidad de encontrar diferentes sentidos en sus canciones. Sus letras no siempre presentan mensajes directos ni explicaciones cerradas. Por el contrario, recurren a imágenes, metáforas y situaciones que dejan espacio para que cada oyente construya su propia interpretación.
+                        Los recitales de los Redondos se destacaron por el protagonismo particular que adquiría el público. Vila (1988) los interpreta como el momento en que el movimiento se celebra a sí mismo y confirma la presencia de un actor colectivo cuya identidad había sido cuestionada por el régimen militar.
                     </p>
 
                     <p>
-                        Esto hace que la experiencia de escuchar una canción no sea necesariamente igual para todas las personas. Una misma letra puede despertar recuerdos, emociones o reflexiones distintas según las experiencias de quien la escucha. De esta manera, la obra no se limita a transmitir un significado único, sino que se completa también a través de la participación de su público.
+                        Las observaciones de Aliano y otros (2009) muestran cómo se concreta esa participación. Siguiendo a Semán, describen que los seguidores que practican el "aguante" conforman una contraescena de banderas, bengalas y coros. Además, a partir de Alabarces y otros (2008), hablan de una "carnavalización" del rock, en la que se diluye la distinción entre músicos y público y los músicos deben reconocer y estimular la acción de este último.
                     </p>
 
                     <p>
-                        En este sentido, el vínculo con la música no depende solamente de lo que el artista quiso expresar, sino también de aquello que cada persona encuentra en ella. Las canciones pueden adquirir significados personales que incluso cambian con el paso del tiempo y con las experiencias de quienes las escuchan.
+                        Ese reconocimiento también aparece en la relación entre el escenario y la multitud: cuando desde el escenario se nombra a la banda, para sus seguidores es un motivo de orgullo y consagración (Aliano, 2009).
+                    </p>
+
+                    <p>
+                        Si el público produce parte de lo que sucede en el recital, la obra deja de ser solamente aquello que hace la banda sobre el escenario. Se convierte en un acontecimiento construido entre los músicos y la multitud. Y esa multitud, a diferencia de los integrantes de la banda, puede seguir reuniéndose incluso después de su separación.
                     </p>
 
                 </div>
 
-                <!-- DESARROLLO 2 -->
+
+                <!-- SEGUNDO APARTADO -->
                 <div class="bloque-ensayo">
 
-                    <h3>La identificación y el sentido de pertenencia</h3>
+                    <h3>El sentido se produce en la recepción</h3>
 
                     <p>
-                        Cuando una obra logra conectar con las experiencias de muchas personas, puede convertirse en un punto de encuentro. En el fenómeno ricotero, esa conexión se manifiesta en una identificación que no se limita al gusto musical. Compartir determinadas canciones, reconocer sus referencias y sentirse parte de un mismo universo simbólico son algunas de las formas en las que se construye una pertenencia colectiva.
+                        El caso del banderazo ofrece un ejemplo de cómo el público reelabora un mensaje. La convocatoria retoma una frase de una entrevista apócrifa de "Patricio Rey", publicada en 1979 en la revista Expreso Imaginario, según la cual solo participando se puede comprender. Sin embargo, la lee en clave religiosa, con referencias a la "misa" y a comulgar la misma fe (Aliano, 2017, pp. 162-163 y 168-169).
                     </p>
 
                     <p>
-                        Esta identificación no significa que todos los seguidores piensen o sientan lo mismo. Por el contrario, cada persona puede relacionarse con la obra desde un lugar diferente. Lo que los une no es necesariamente una interpretación compartida de cada canción, sino la posibilidad de reconocerse dentro de un universo cultural común.
+                        La frase original no cambia, pero sí su sentido, porque quienes la reciben la inscriben en otra forma de interpretarla.
                     </p>
 
                     <p>
-                        Así, la música funciona como un punto de partida para generar vínculos entre personas que quizás no comparten las mismas experiencias, pero encuentran en una obra artística algo con lo que pueden identificarse. El fenómeno deja de estar centrado exclusivamente en quien produce la música y también comienza a construirse desde quienes la reciben, la interpretan y la hacen propia.
+                        Las banderas muestran el mismo proceso. Los seguidores toman imágenes y frases de las letras, del arte de los discos y de entrevistas. Consideran que las canciones admiten múltiples interpretaciones, que no se evalúan necesariamente como correctas o incorrectas, sino como personales (Aliano et al., 2009).
+                    </p>
+
+                    <p>
+                        Un caso lo ilustra: un grupo de Tandil puso en su bandera una frase que había construido a partir de una letra, y algunos de sus integrantes creían que la había dicho el Indio. El mensaje atribuido al artista era, en parte, una producción del propio público.
+                    </p>
+
+                    <p>
+                        Además, un mismo entrevistado explicó el significado de la frase de su bandera de dos maneras distintas según estuviera en el recital o en su casa. Esto llevó a los autores a señalar que los relatos varían según el contexto y que no existe una identidad esencial que el recital simplemente refleje.
+                    </p>
+
+                    <p>
+                        El mensaje también opera fuera del recital. Uno de los entrevistados cuenta que utilizó una frase y algunos movimientos del Indio al reclamarle a su empleador unas horas extras. Las letras funcionan así como recursos para narrar la propia experiencia y actuar en ella.
+                    </p>
+
+                    <p>
+                        Esto no significa que cualquier interpretación sea posible. Aliano (2017) subraya que la recepción es una actividad productiva —que incluye la interpretación, las relaciones con otros discursos y la producción de contenidos— y que se realiza desde determinadas condiciones sociales (pp. 170-171). El artista deja de ser el único garante del sentido y la obra puede adquirir nuevos significados a través de quienes la reciben.
                     </p>
 
                 </div>
 
-                <!-- DESARROLLO 3 -->
+
+                <!-- TERCER APARTADO -->
                 <div class="bloque-ensayo">
 
-                    <h3>Cuando una obra trasciende a su creador</h3>
+                    <h3>Una comunidad que trasciende a sus protagonistas</h3>
 
                     <p>
-                        Un aspecto interesante de este fenómeno es que los sentidos construidos alrededor de una obra no permanecen bajo el control exclusivo de su creador. Una vez que las canciones circulan y llegan a distintas personas, comienzan a formar parte de nuevas experiencias y contextos. Cada escucha puede renovar su significado y establecer relaciones que no necesariamente estaban presentes en el momento de su creación.
+                        La comunidad que protagonizó esa recepción nunca fue homogénea. La banda nació vinculada a vanguardias estéticas de clases medias urbanas y, durante los años noventa, se volvió masiva con la incorporación de un público de sectores populares de la periferia (Aliano, 2017, p. 161, siguiendo a Semán, 2006, y a Alabarces y otros, 2008).
                     </p>
 
                     <p>
-                        Esto permite comprender por qué una producción artística puede adquirir una dimensión cultural propia. Su importancia ya no depende únicamente de su origen, sino también de las formas en que es recibida, compartida y resignificada. El público no ocupa un lugar pasivo: participa en la construcción de aquello que la obra representa.
+                        Con la disolución de los Redondos en 2001, la figura de Solari como solista se convirtió en un nuevo centro de identificación. Junto a Los Fundamentalistas del Aire Acondicionado continuó desarrollando su trayectoria musical y sus recitales mantuvieron una fuerte dimensión colectiva.
                     </p>
 
                     <p>
-                        En el caso del Indio Solari, esta relación entre creación y recepción permite pensar su influencia más allá de lo estrictamente musical. Su obra se convirtió en un espacio de identificación para muchas personas, y esa construcción colectiva es una parte fundamental para comprender el alcance del fenómeno.
+                        Aquello que Aliano (2017) llama una "comunidad de gusto" también funciona a través de las discusiones entre sus integrantes. En los foros, los seguidores sostienen distintas posturas: algunos entienden la condición ricotera como algo íntimo, mientras que otros la consideran una oportunidad de participación colectiva (pp. 164-168).
+                    </p>
+
+                    <p>
+                        Que discutan el sentido de su propia comunidad sin la banda presente indica que la autoridad sobre qué significa ser ricotero no pertenece exclusivamente al artista, sino que también se construye entre sus seguidores.
+                    </p>
+
+                    <p>
+                        La comunidad, además, se renueva. Los jóvenes entrevistados en los estudios mencionados cuentan que las generaciones más nuevas cargan con la sospecha de no ser verdaderas por no haber vivido la época de los Redondos. Frente a esto, se reconocen como una nueva generación que actualiza y continúa esa pertenencia (Aliano, 2017, pp. 169-170).
+                    </p>
+
+                    <p>
+                        El fallecimiento de Solari en 2026 plantea una nueva dimensión de esta cuestión. Ya no se trata solamente de la separación de una banda o de la ausencia de sus integrantes, sino de la falta de una figura que durante décadas funcionó como uno de los principales centros de identificación de la comunidad. La continuidad del fenómeno queda entonces ligada, más que nunca, a las prácticas y los sentidos que sus seguidores construyeron colectivamente.
                     </p>
 
                 </div>
+
+
+                <!-- CUARTO APARTADO -->
+                <div class="bloque-ensayo">
+
+                    <h3>Dos objeciones</h3>
+
+                    <h4>¿Se trata solamente de nostalgia?</h4>
+
+                    <p>
+                        La nostalgia mira hacia atrás y suele vincularse con quienes vivieron una determinada época. Sin embargo, los estudios también muestran la presencia de jóvenes que no compartieron la experiencia original de los Redondos y que, aun así, reclaman un lugar dentro de la comunidad y proponen actualizarla.
+                    </p>
+
+                    <p>
+                        Esto se parece más a una transmisión de prácticas —cómo ir a un recital, qué cantar o qué llevar— que a un simple recuerdo del pasado. De todos modos, se trata de casos puntuales y la pregunta sobre cómo se transforma esa pertenencia continúa abierta.
+                    </p>
+
+
+                    <h4>¿Se está idealizando al público?</h4>
+
+                    <p>
+                        La sociedad también participa en la recepción del fenómeno, y no siempre lo hace de manera positiva. Un estudio sobre la prensa muestra cómo los Redondos pasaron de ser presentados como una vanguardia musical a convertirse en una supuesta caja de resonancia de jóvenes problemáticos. Las noticias sobre la banda fueron desplazándose de las secciones de música hacia las policiales.
+                    </p>
+
+                    <p>
+                        La misma lógica de la recepción permite comprender ese estigma: también se producen interpretaciones desde afuera de la comunidad. Frente a ellas, algunos seguidores respondieron a través de banderas que dialogaban con las acusaciones de violencia dirigidas hacia los ricoteros (Aliano et al., 2009).
+                    </p>
+
+                    <p>
+                        Por lo tanto, lo que se transmite no es un mensaje único ni una identidad uniforme, sino una conversación entre el artista, sus seguidores y la sociedad.
+                    </p>
+
+                </div>
+
 
                 <!-- CONCLUSIÓN -->
-                <div class="bloque-ensayo">
+                <div class="conclusion-ensayo">
 
                     <h3>Conclusión</h3>
 
                     <p>
-                        El fenómeno del Indio Solari demuestra que la importancia de una obra artística no se encuentra solamente en aquello que produce su creador. También se construye a partir de las interpretaciones, los vínculos y los significados que aparecen cuando esa obra entra en contacto con otras personas.
+                        El fenómeno ricotero sobrevive a sus protagonistas porque su sentido se produjo, desde el principio, en el encuentro entre una obra y quienes la recibieron. Los recitales, las banderas, las letras reinterpretadas y las discusiones dentro de la comunidad muestran que el público no fue un receptor pasivo, sino una parte activa de la construcción del fenómeno.
                     </p>
 
                     <p>
-                        Las canciones pueden convertirse en referencias personales, generar identificaciones colectivas y formar parte de la manera en que un grupo se reconoce a sí mismo. Por eso, reducir este fenómeno a una cuestión de popularidad o éxito musical dejaría afuera una dimensión fundamental: la relación que se construyó entre la obra y quienes la hicieron propia.
+                        Esa participación permitió que una comunidad se organizara sin depender completamente de un centro y que pudiera renovarse con nuevas generaciones. La obra dejó de pertenecer únicamente a quienes la crearon para convertirse también en un espacio de identificación, intercambio y producción de sentidos.
                     </p>
 
                     <p>
-                        En definitiva, lo que permite comprender su alcance cultural es justamente aquello que sucede más allá de la música: los sentidos que se multiplican, las experiencias que se comparten y la posibilidad de que una obra encuentre nuevos significados en cada persona que se acerca a ella.
+                        Los casos analizados son acotados y no permiten afirmar que estos mensajes transformen a la sociedad en su conjunto. Sí muestran que una obra puede ser retomada como lenguaje para narrar la propia vida y actuar en ella.
+                    </p>
+
+                    <p>
+                        La separación de los Redondos y, posteriormente, la ausencia de Solari plantean una pregunta que permanece abierta: ¿cómo se configura una comunidad cuando ya no está presente la figura que durante tanto tiempo funcionó como su centro? Quizás la respuesta se encuentre en aquello que sus seguidores continúan haciendo con la obra: mantenerla viva a través de sus propias interpretaciones y experiencias.
                     </p>
 
                 </div>
@@ -207,7 +302,7 @@
                 <div class="col-12 col-lg-4 mb-4 text-center text-lg-start">
                     <p class="texto-pie mx-auto mx-lg-0">
                         Esta página fue creada en un contexto educativo de aprendizaje.
-                        No busca replicar ni apropiarse del contenido mostrado
+                        No busca replicar ni apropiarse del contenido mostrado.
                     </p>
                 </div>
 
@@ -217,7 +312,7 @@
 
                     <ul class="list-unstyled">
                         <li class="mb-2"><a href="index.html">Inicio</a></li>
-                        <li class="mb-2"><a href="contacto.html">Cartas</a></li>
+                        <li class="mb-2"><a href="contacto.html">Foro</a></li>
                         <li class="mb-2"><a href="creditos.html">Créditos</a></li>
                     </ul>
                 </div>

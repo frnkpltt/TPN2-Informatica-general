@@ -1,7 +1,7 @@
 /* Fondo general de la página */
 body {
-    background-color: black;
-    color: black;
+    background-color: rgb(0, 0, 0);
+    color: rgb(255, 255, 255);
     text-align: center;
     margin: 20px;
     padding: 10px;
@@ -11,7 +11,7 @@ body {
 body > header,
 body > main,
 body > footer {
-    background-color: rgb(131, 9, 9);
+    background-color: rgb(243, 0, 0);
     max-width: 1000px;
     margin: 0 auto;
     padding: 30px;
@@ -21,7 +21,7 @@ body > footer {
 h1 {
     font-family: 'New Rocker', cursive;
     font-size: 2.2rem;
-    color: black;
+    color: rgb(0, 0, 0);
 }
 
 
@@ -39,7 +39,7 @@ h1 {
 h2 {
     font-family: 'Milonga', cursive;
     font-size: 1.8rem;
-    color: rgb(200, 9, 9);
+    color: rgb(243, 9, 9);
 }
 
 /* Secciones */
@@ -139,7 +139,7 @@ a {
     left: 50%;
     width: 180px;
     height: 140px;
-    background-color: rgb(131, 9, 9);
+    background-color: rgb(243, 0, 0)    ;
     border-radius: 6px;
     transform: translateX(-50%);
     z-index: 2;          /* queda DELANTE de la carta */
@@ -201,8 +201,8 @@ a {
 /* Botón "Enviar carta" */
 /* Se usa #botonEnviar para ganarle a la clase .btn de Bootstrap */
 #botonEnviar {
-    background-color: rgb(131, 9, 9);
-    border-color: rgb(131, 9, 9);
+    background-color: rgb(243, 0, 0);
+    border-color: rgb(243, 0, 0);
     color: #ffffff;
     border-radius: 30px;
     padding: 10px 24px;
@@ -252,14 +252,14 @@ a {
     font-family: inherit;
     background-color: black;
     color: white;
-    border-color: rgb(131, 9, 9);
+    border-color: rgb(243, 0, 0);
     
 }
 
 #botonOtra:hover {
     background-color:  white;
     color: black;
-    border-color: rgb(131, 9, 9);
+    border-color: rgb(243, 0, 0);
 }
 
 /* ---------------------------------------------------- */
@@ -297,7 +297,7 @@ a {
 }
 
 .intro-archivo p { font-size: 1rem; }
-.intro-archivo h2 {color: rgb(rgb(255, 0, 0) green blue / alpha);}
+.intro-archivo h2 {color: rgb(rgb(243, 0, 0) green blue / alpha);}
 #comoFunciona { text-align: left; margin-top: 1rem; }
 
 /* Archivo visual: vista de lista */
@@ -309,7 +309,7 @@ a {
   text-align: left;
   color: white;                          /* el body global es negro */
   background-color: black;
-  border: 2px solid rgb(131, 9, 9);      /* sin visitar: bordó, como los puntos rojos */
+  border: 2px solid rgb(243, 0, 0);      /* sin visitar: bordó, como los puntos rojos */
   overflow: hidden;
 }
 
@@ -342,7 +342,7 @@ a {
 .btn.btn-archivo {
   --bs-btn-color: white;
   --bs-btn-bg: black;
-  --bs-btn-border-color: rgb(131, 9, 9);
+  --bs-btn-border-color: rgb(243, 0, 0);
 
   --bs-btn-hover-color: black;
   --bs-btn-hover-bg: white;
@@ -354,24 +354,24 @@ a {
 }
 
 /* Créditos */
-.creditos h2 { color: rgb(245, 0, 0); }          /* más contraste que el bordó sobre fondo oscuro */
+.creditos h2 { color: rgb(243, 0, 0); }          /* más contraste que el bordó sobre fondo oscuro */
 
 .creditos dt,
 .creditos dd {
-  color: white;                                  /* el body global es negro */
+  color: rgb(255, 255, 255);                                  /* el body global es negro */
   text-align: left;
   font-size: 1rem;
 }
 
 .integrante {
-  border: 2px solid rgb(245, 0, 0);
+  border: 2px solid rgb(243, 0, 0);
   border-radius: 8px;
   padding: 1rem;
 }
 
 .integrante h3 {
   font-family: 'Milonga', cursive;
-  color: rgb(245, 0, 0);
+  color: rgb(243, 0, 0);
 }
 
 .integrante p {
@@ -393,12 +393,12 @@ a {
 }
 
 .creditos details {
-  border-bottom: 1px solid rgb(131, 9, 9);
+  border-bottom: 1px solid rgb(243, 0, 0);
   padding: 0.5rem 0;
 }
 
 .creditos summary {
-  color: white;
+  color: rgb(255, 255, 255);
   text-align: left;
   font-size: 1rem;
   cursor: pointer;
@@ -406,7 +406,7 @@ a {
 
 /* Marca lo que falta completar: sacar al entregar */
 .pendiente {
-  border: 1px dashed white;
+  border: 1px dashed rgb(255, 255, 255);
   padding: 0.25rem 0.5rem;
 }
 
@@ -435,7 +435,7 @@ a {
 /* Línea de tiempo */
 
 .hoja {
-    background-color: #f4ecc8;           /* amarillo papel */
+    background-color: #ffffff;           /* blanco */
     color: #2b2b2b;                      /* texto oscuro, para que se lea */
     font-family: 'Courier New', Courier, monospace;   /* tipografía de máquina de escribir */
 
@@ -450,7 +450,7 @@ a {
 }
 
 .hoja h3 {
-    color: #1a1a1a;
+    color: rgb(0, 0, 0);
     font-size: 1.2rem;
     margin-top: 1.5rem;
 }
@@ -504,7 +504,7 @@ a {
     height: 48px;
     border: none;
     border-radius: 50%;
-    background-color: rgb(131, 9, 9);
+    background-color: rgb(243, 0, 0);
     color: #ffffff;
     font-size: 1.4rem;
     line-height: 1;
@@ -512,7 +512,7 @@ a {
 }
 
 #botoneraRecorrido button:hover {
-    background-color: #c0392b;
+    background-color: rgb(243, 0, 0);
 }
 
 /* ⏯ cuando el recorrido está pausado: cambia de color para que se note */
@@ -527,11 +527,11 @@ a {
 #modalAlbum .modal-content {
     background-color: black;
     color: white;
-    border: 2px solid rgb(131, 9, 9);
+    border: 2px solid rgb(243, 0, 0);
 }
 
 #modalAlbum .modal-header {
-    border-bottom: 1px solid rgb(131, 9, 9);
+    border-bottom: 1px solid rgb(243, 0, 0);
 }
 
 #modalAlbum .modal-body {
@@ -540,7 +540,7 @@ a {
 
 #modalAlbum .modal-body h3 {
     font-family: 'Milonga', cursive;
-    color: rgb(131, 9, 9);
+    color: rgb(243, 0, 0);
 }
 
 #modalAlbum .modal-body p {
@@ -599,7 +599,7 @@ a {
 }
 
 .tarjeta-inicio h3 {
-    color: rgb(245, 0, 0);
+    color: rgb(243, 0, 0);
     font-family: 'Milonga', cursive;
     font-size: 1.3rem;
     margin-top: 10px;
@@ -611,7 +611,7 @@ a {
 /* Bordes y efectos de las tarjetas de inicio */
 
 .tarjeta-inicio {
-    border: 2px solid rgb(245, 0, 0);
+    border: 2px solid rgb(243, 0, 0);
     border-radius: 8px;
     padding: 10px;
     transition: transform 0.3s ease;
@@ -629,7 +629,7 @@ a {
 }
 /* Cambio de color al hacer click */
 .tarjeta-inicio:active {
-    background-color: rgb(245, 0, 0);
+    background-color: rgb(243, 0, 0);
     border-color: white;
 }
 
@@ -644,7 +644,7 @@ a {
 }
 
 .navbar .dropdown-item.active {
-    background-color: rgb(245, 0, 0);
+    background-color: rgb(243, 0, 0);
     color: white;
 }
 
@@ -655,7 +655,7 @@ a {
 #piePagina {
     background-color: #1e1e1e;
     color: #ffffff;
-    border-top: 3px solid rgb(245, 0, 0);
+    border-top: 3px solid rgb(243, 0, 0);
     text-align: left;
 }
 
@@ -674,7 +674,7 @@ a {
     text-transform: uppercase;   /* en mayúsculas, como en el menú */
     padding-bottom: 6px;
     margin-bottom: 12px;
-    border-bottom: 2px solid rgb(131, 9, 9);
+    border-bottom: 2px solid rgb(243, 0, 0);
     display: inline-block;
 }
 
@@ -685,8 +685,21 @@ a {
 }
 
 #piePagina a:hover {
-    color: rgb(245, 0, 0);
+    color: rgb(243, 0, 0);
 }
 
-.bloque-ensayo { color: rgb(245, 0, 0);
+.bloque-ensayo { color: rgb(243, 0, 0);
   font-family: 'Milonga', cursive; }
+  
+  /* Imagen de portada de Inicio */
+.imagen-portada {
+    width: 100%;
+}
+
+.imagen-portada img {
+    display: block;
+    width: 100%;
+    max-width: 430px;
+    height: auto;
+    margin: 0 auto;
+}
