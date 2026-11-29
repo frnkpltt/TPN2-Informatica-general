@@ -353,6 +353,63 @@ a {
   --bs-btn-active-border-color: white;
 }
 
+/* Créditos */
+.creditos h2 { color: rgb(245, 0, 0); }          /* más contraste que el bordó sobre fondo oscuro */
+
+.creditos dt,
+.creditos dd {
+  color: white;                                  /* el body global es negro */
+  text-align: left;
+  font-size: 1rem;
+}
+
+.integrante {
+  border: 2px solid rgb(245, 0, 0);
+  border-radius: 8px;
+  padding: 1rem;
+}
+
+.integrante h3 {
+  font-family: 'Milonga', cursive;
+  color: rgb(245, 0, 0);
+}
+
+.integrante p {
+  font-size: 1rem;
+  text-align: left;
+}
+
+.integrante img {
+  width: 100%;
+  max-width: 220px;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.integrante a {
+  color: #f0a5a5;                                /* el negro global sería invisible acá */
+  font-size: inherit;                            /* y el 1.5em lo haría enorme */
+}
+
+.creditos details {
+  border-bottom: 1px solid rgb(131, 9, 9);
+  padding: 0.5rem 0;
+}
+
+.creditos summary {
+  color: white;
+  text-align: left;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+/* Marca lo que falta completar: sacar al entregar */
+.pendiente {
+  border: 1px dashed white;
+  padding: 0.25rem 0.5rem;
+}
+
 /* Adaptación para pantallas grandes */
 @media (min-width: 768px) {
     #bloque {
