@@ -213,6 +213,10 @@ a {
     border-color: #c0392b;
 }
 
+#zonaCancion a {
+    font-size: 0.9rem;
+}
+
 /* ---------------------------------------------------- */
 
 /* Reproductor de música */
