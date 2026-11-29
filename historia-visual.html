@@ -5,10 +5,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Ladrón de mi cerebro</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Arvo:ital,wght@0,400;0,700;1,400;1,700&family=Barlow:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Milonga&family=New+Rocker&display=swap" rel="stylesheet">
-<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
-  <link rel="stylesheet" href="estilos/nuestro.css">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Arvo:ital,wght@0,400;0,700;1,400;1,700&family=Barlow:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Milonga&family=New+Rocker&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="estilos/nuestro.css">
 </head>
 <body>
 
@@ -37,7 +37,7 @@
                         INICIO
                         </a>
                         <ul class="dropdown-menu">
-                        <a class="dropdown-item" href="index.html">INICIO</a> 
+                        <li><a class="dropdown-item" href="index.html">INICIO</a></li>
                         <li><a class="dropdown-item" href="contacto.html">CARTAS</a></li>
                         <li><a class="dropdown-item" href="creditos.html">CRÉDITOS</a></li>
 
@@ -80,30 +80,31 @@
     <h2>Archivo visual</h2>
     <p>Una esfera de recuerdos. Arrastrá para girarla y tocá un punto rojo para abrirlo.</p>
 
-    <button class="btn" type="button"
+    <button class="btn btn-archivo" type="button"
             data-bs-toggle="collapse" data-bs-target="#comoFunciona"
             aria-expanded="false" aria-controls="comoFunciona">
       ¿Cómo funciona?
 
     </button>
-    <button id="cambiarVista" type="button" class="btn">Ver como lista</button>
-    <section id="lista" hidden>
-  <p>Las mismas piezas de la esfera, en lista. Tocá una para abrirla.</p>
-  <div class="row row-cols-2 row-cols-md-3 row-cols-lg-4 g-3" id="listaPiezas"></div>
 
+    <button id="cambiarVista" type="button" class="btn btn-archivo">Ver como lista</button>
 
     <div class="collapse" id="comoFunciona">
-      <p><strong>Qué es.</strong> Esta esfera es un archivo de fotos y videos de la historia de los Redondos y del Indio. Cada punto rojo es un recuerdo; los puntos blancos, tenues, son la multitud.</p>
-      <p><strong>Explorar.</strong> Arrastrá para girar la esfera. Con la rueda del mouse, o pellizcando con dos dedos en el celular, te acercás y te alejás.</p>
-      <p><strong>Abrir un recuerdo.</strong> Tocá un punto rojo y se abre una ficha con la imagen o el video, su historia y de dónde salió.</p>
-      <p><strong>Trazar tu recorrido.</strong> Cada recuerdo que abrís se une con el anterior por una línea, y el último se une con el primero: tu recorrido se cierra sobre sí mismo, sin principio ni fin. Los recuerdos que ya visitaste se vuelven blancos y el último queda más grande. Podés volver a cualquiera.</p>
-      <p><strong>Guardado.</strong> Tu recorrido queda guardado en este dispositivo. Para empezar de nuevo, usá «Reiniciar recorrido».</p>
+        <p><strong>Qué es.</strong> Esta esfera es un archivo de fotos y videos de la historia de los Redondos y del Indio. Cada punto rojo es un recuerdo; los puntos blancos, tenues, son la multitud.</p>
+        <p><strong>Explorar.</strong> Arrastrá para girar la esfera. Con la rueda del mouse, o pellizcando con dos dedos en el celular, te acercás y te alejás.</p>
+        <p><strong>Abrir un recuerdo.</strong> Tocá un punto rojo y se abre una ficha con la imagen o el video, su historia y de dónde salió.</p>
+        <p><strong>Trazar tu recorrido.</strong> Cada recuerdo que abrís se une con el anterior por una línea, y el último se une con el primero: tu recorrido se cierra sobre sí mismo, sin principio ni fin. Los recuerdos que ya visitaste se vuelven blancos y el último queda más grande. Podés volver a cualquiera.</p>
+        <p><strong>Guardado.</strong> Tu recorrido queda guardado en este dispositivo. Para empezar de nuevo, usá «Reiniciar recorrido».</p>
     </div>
-  </section>
 
-  <section id="rizoma"></section>
-  
-  <button id="reiniciar" type="button" class="btn mt-3">Reiniciar recorrido</button>
+    <section id="rizoma"></section>
+
+    <section id="lista" hidden>
+        <p>Las mismas piezas de la esfera, en lista. Tocá una para abrirla.</p>
+        <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-3" id="listaPiezas"></div>
+    </section>
+
+    <button id="reiniciar" type="button" class="btn btn-archivo mt-3">Reiniciar recorrido</button>
 </main>
 
 <footer id="piePagina" class="py-5">

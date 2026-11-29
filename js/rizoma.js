@@ -179,7 +179,7 @@ function mouseReleased() {
     if (vista === 'lista') return;
    if (fichaAbierta) return;   // NUEVO: con la ficha abierta, la esfera no escucha
 
-    if (dist(mouseX, mouseY, inicioX, inicioY) > 5) return;
+    if (dist(mouseX, mouseY, inicioX, inicioY) > 10) return;
     if (mouseX < 0 || mouseX > width || mouseY < 0 || mouseY > height) return;
 
     const foto = buscarFotoCercana(mouseX, mouseY);

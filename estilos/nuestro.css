@@ -39,7 +39,7 @@ h1 {
 h2 {
     font-family: 'Milonga', cursive;
     font-size: 1.8rem;
-    color: rgb(131, 9, 9);
+    color: rgb(200, 9, 9);
 }
 
 /* Secciones */
@@ -297,6 +297,7 @@ a {
 }
 
 .intro-archivo p { font-size: 1rem; }
+.intro-archivo h2 {color: rgb(rgb(255, 0, 0) green blue / alpha);}
 #comoFunciona { text-align: left; margin-top: 1rem; }
 
 /* Archivo visual: vista de lista */
@@ -336,6 +337,21 @@ a {
 }
 
 .pieza:focus-visible { outline: 3px solid white; outline-offset: 2px; }
+
+/* Archivo visual: botones */
+.btn.btn-archivo {
+  --bs-btn-color: white;
+  --bs-btn-bg: black;
+  --bs-btn-border-color: rgb(131, 9, 9);
+
+  --bs-btn-hover-color: black;
+  --bs-btn-hover-bg: white;
+  --bs-btn-hover-border-color: white;
+
+  --bs-btn-active-color: black;
+  --bs-btn-active-bg: white;
+  --bs-btn-active-border-color: white;
+}
 
 /* Adaptación para pantallas grandes */
 @media (min-width: 768px) {
