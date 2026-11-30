@@ -7,24 +7,31 @@
 
     <title>Ladrón de mi cerebro</title>
 
+    <!-- Conexión con Google Fonts para cargar las tipografías -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
+    <!-- Tipografías utilizadas en el sitio -->
     <link href="https://fonts.googleapis.com/css2?family=Arvo:ital,wght@0,400;0,700;1,400;1,700&family=Barlow:wght@400;500;600;700;800&family=Milonga&family=New+Rocker&display=swap" rel="stylesheet">
 
+    <!-- Hoja de estilos de Bootstrap -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
 
+    <!-- Hoja de estilos propia del proyecto -->
     <link rel="stylesheet" href="estilos/nuestro.css">
 </head>
 
 <body>
 
-<header>
+ <!-- ENCABEZADO Y MENU DE NAVEGACIÓN HAMBURGUESA -->
+  <header>
     <nav class="navbar navbar-expand-lg">
         <div class="container-fluid">
 
+            <!-- Título principal del sitio -->
             <h1>Ladrón de mi cerebro</h1>
 
+            <!-- Botón que despliega el menú en pantallas pequeñas -->
             <button class="navbar-toggler" type="button"
                 data-bs-toggle="collapse"
                 data-bs-target="#menuPrincipal"
@@ -34,27 +41,31 @@
                 <span class="navbar-toggler-icon"></span>
             </button>
 
+            <!-- Contenido del menú de navegación -->
             <div class="collapse navbar-collapse" id="menuPrincipal">
                 <ul class="navbar-nav ms-auto">
 
+                    <!-- Menú INICIO -->
                     <li class="nav-item dropdown">
-                       <a class="nav-link dropdown-toggle active" href="#"
-                       role="button" data-bs-toggle="dropdown" aria-current="page">
-                        INICIO
+                        <a class="nav-link dropdown-toggle active" href="#"
+                            role="button" data-bs-toggle="dropdown" aria-current="page">
+                            INICIO
                         </a>
-                        <ul class="dropdown-menu">
-                        <a class="dropdown-item active" href="index.html" aria-current="page">INICIO</a> 
-                        <li><a class="dropdown-item" href="contacto.html">CARTAS</a></li>
-                        <li><a class="dropdown-item" href="creditos.html">CRÉDITOS</a></li>
 
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item active" href="index.html" aria-current="page">INICIO</a></li>
+                            <li><a class="dropdown-item" href="contacto.html">CARTAS</a></li>
+                            <li><a class="dropdown-item" href="creditos.html">CRÉDITOS</a></li>
                         </ul>
                     </li>
 
+                    <!-- Menú HISTORIA -->
                     <li class="nav-item dropdown">
                         <a class="nav-link dropdown-toggle" href="#"
                             role="button" data-bs-toggle="dropdown">
                             HISTORIA
                         </a>
+
                         <ul class="dropdown-menu">
                             <li><a class="dropdown-item" href="linea-de-tiempo.html">LÍNEA DE TIEMPO</a></li>
                             <li><a class="dropdown-item" href="ensayo.html">ENSAYO</a></li>
@@ -62,11 +73,13 @@
                         </ul>
                     </li>
 
+                    <!-- Menú VISUAL -->
                     <li class="nav-item dropdown">
                         <a class="nav-link dropdown-toggle" href="#"
                             role="button" data-bs-toggle="dropdown">
                             VISUAL
                         </a>
+
                         <ul class="dropdown-menu">
                             <li><a class="dropdown-item" href="albumes.html">ÁLBUMES</a></li>
                             <li><a class="dropdown-item" href="historia-visual.html">VISUAL</a></li>
@@ -80,6 +93,7 @@
     </nav>
 </header>
 
+<!-- CONTENIDO PRINCIPAL DE LA PÁGINA -->
 <main id="inicio">
 
     <!-- PORTADA PRINCIPAL -->
@@ -89,7 +103,6 @@
 
             <h2>Carlos Alberto Solari</h2>
 
-
             <p>
                 Una mirada sobre su música, su historia y el fenómeno
                 cultural que se construyó alrededor de su figura.
@@ -97,15 +110,14 @@
 
         </div>
 
+        <!-- Fotografía principal -->
         <div class="imagen-portada">
-            <!-- Reemplazar por una fotografía del Indio -->
             <img src="img/indio-portada.jpeg" alt="Indio Solari">
         </div>
 
     </section>
 
-
-    <!-- PRESENTACIÓN -->
+    <!-- PRESENTACIÓN DEL ARTISTA -->
     <section id="presentacionInicio">
 
         <div class="titulo-seccion">
@@ -132,50 +144,75 @@
                 </p>
             </div>
 
-
         </div>
     </section>
 
+    <!-- RECORRIDO MUSICAL Y CULTURA RICOTERA -->
+    <div id="bloquesInicio">
 
-   <!-- RECORRIDO Y CULTURA RICOTERA -->
-<div id="bloquesInicio">
+        <!-- RECORRIDO MUSICAL -->
+        <section id="recorridoInicio">
 
-    <!-- RECORRIDO MUSICAL -->
-    <section id="recorridoInicio">
-        <div class="titulo-seccion">
-            <p>DE LOS REDONDOS A LOS FUNDAMENTALISTAS</p>
-            <h2>Un recorrido por su música</h2>
-        </div>
+            <div class="titulo-seccion">
+                <p>DE LOS REDONDOS A LOS FUNDAMENTALISTAS</p>
+                <h2>Un recorrido por su música</h2>
+            </div>
 
-        <p>Su historia está estrechamente ligada a Patricio Rey y sus Redonditos de Ricota, banda que integró junto a Skay Beilinson y que se convirtió en uno de los proyectos más influyentes del rock nacional.</p>
+            <p>
+                Su historia está estrechamente ligada a Patricio Rey y sus
+                Redonditos de Ricota, banda que integró junto a Skay Beilinson
+                y que se convirtió en uno de los proyectos más influyentes
+                del rock nacional.
+            </p>
 
-        <p>Luego de la separación de la banda, Solari comenzó una nueva etapa musical junto a Los Fundamentalistas del Aire Acondicionado. Este proyecto le permitió continuar desarrollando su obra y presentarse ante nuevas generaciones de seguidores.</p>
-    </section>
+            <p>
+                Luego de la separación de la banda, Solari comenzó una nueva
+                etapa musical junto a Los Fundamentalistas del Aire Acondicionado.
+                Este proyecto le permitió continuar desarrollando su obra y
+                presentarse ante nuevas generaciones de seguidores.
+            </p>
 
-    <!-- CULTURA RICOTERA -->
-    <section id="universoSolari">
-        <div class="titulo-seccion">
-            <p>MÁS ALLÁ DE LAS CANCIONES</p>
-            <h2>La cultura ricotera</h2>
-        </div>
+        </section>
 
-        <p>Alrededor de su música se formó una comunidad que encontró en las canciones, los recitales y sus símbolos una forma de identificación colectiva. Ser parte de ese público implica mucho más que escuchar una banda: también significa compartir experiencias, recuerdos y códigos propios.</p>
+        <!-- CULTURA RICOTERA -->
+        <section id="universoSolari">
 
-        <p>Los recitales se convirtieron en encuentros multitudinarios y en acontecimientos que forman parte de la historia del rock argentino. Esa conexión entre el artista y su público es una de las características que hacen que el fenómeno ricotero siga vigente.</p>
-    </section>
+            <div class="titulo-seccion">
+                <p>MÁS ALLÁ DE LAS CANCIONES</p>
+                <h2>La cultura ricotera</h2>
+            </div>
 
-</div>
+            <p>
+                Alrededor de su música se formó una comunidad que encontró
+                en las canciones, los recitales y sus símbolos una forma de
+                identificación colectiva. Ser parte de ese público implica
+                mucho más que escuchar una banda: también significa compartir
+                experiencias, recuerdos y códigos propios.
+            </p>
 
-    <!-- ACCESOS A OTRAS PÁGINAS -->
+            <p>
+                Los recitales se convirtieron en encuentros multitudinarios
+                y en acontecimientos que forman parte de la historia del
+                rock argentino. Esa conexión entre el artista y su público
+                es una de las características que hacen que el fenómeno
+                ricotero siga vigente.
+            </p>
+
+        </section>
+
+    </div>
+
+    <!-- ACCESOS A OTRAS PÁGINAS DEL SITIO -->
     <section id="explorarInicio">
 
         <div class="titulo-seccion">
-    
             <h2>Explorá el sitio</h2>
         </div>
 
+        <!-- Grilla de tarjetas de acceso: Bootstrap organiza las columnas -->
         <div class="row g-4 tarjetas-inicio">
 
+            <!-- Acceso a Historia -->
             <div class="col-12 col-md-6 col-lg-3">
                 <a href="linea-de-tiempo.html" class="tarjeta-inicio">
                     <img src="img/acceso-historia.jpeg" alt="Historia del Indio Solari">
@@ -186,6 +223,7 @@
                 </a>
             </div>
 
+            <!-- Acceso a Álbumes -->
             <div class="col-12 col-md-6 col-lg-3">
                 <a href="albumes.html" class="tarjeta-inicio">
                     <img src="img/acceso-albumes.jpeg" alt="Álbumes musicales">
@@ -196,6 +234,7 @@
                 </a>
             </div>
 
+            <!-- Acceso al Archivo Visual -->
             <div class="col-12 col-md-6 col-lg-3">
                 <a href="historia-visual.html" class="tarjeta-inicio">
                     <img src="img/acceso-visual.jpeg" alt="Archivo visual">
@@ -206,6 +245,7 @@
                 </a>
             </div>
 
+            <!-- Acceso al Ensayo -->
             <div class="col-12 col-md-6 col-lg-3">
                 <a href="ensayo.html" class="tarjeta-inicio">
                     <img src="img/acceso-ensayo.jpeg" alt="Ensayo sobre el Indio Solari">
@@ -221,19 +261,20 @@
 
 </main>
 
+<!-- PIE DE PÁGINA -->
 <footer id="piePagina" class="py-5">
     <div class="container">
         <div class="row">
 
-            <!-- Texto aclaratorio (izquierda) -->
+            <!-- Texto aclaratorio -->
             <div class="col-12 col-lg-4 mb-4 text-center text-lg-start">
-                 <p class="texto-pie mx-auto mx-lg-0">
+                <p class="texto-pie mx-auto mx-lg-0">
                     Esta página fue creada en un contexto educativo de aprendizaje.
                     No busca replicar ni apropiarse del contenido mostrado
                 </p>
             </div>
 
-            <!-- INICIO -->
+            <!-- Enlaces de Inicio -->
             <div class="col-4 col-lg-2 offset-lg-2 mb-3 text-center">
                 <h3>Inicio</h3>
                 <ul class="list-unstyled">
@@ -243,7 +284,7 @@
                 </ul>
             </div>
 
-            <!-- HISTORIA -->
+            <!-- Enlaces de Historia -->
             <div class="col-4 col-lg-2 mb-3 text-center">
                 <h3>Historia</h3>
                 <ul class="list-unstyled">
@@ -253,7 +294,7 @@
                 </ul>
             </div>
 
-            <!-- VISUAL -->
+            <!-- Enlaces de Visual -->
             <div class="col-4 col-lg-2 mb-3 text-center">
                 <h3>Visual</h3>
                 <ul class="list-unstyled">
@@ -267,6 +308,7 @@
     </div>
 </footer>
 
+<!-- JavaScript de Bootstrap: permite desplegar el menú y sus opciones -->
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
 
 </body>

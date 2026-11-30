@@ -1,7 +1,6 @@
 
 // RECORRIDO INTERACTIVO DEL ENSAYO
 
-const ensayo = document.querySelector("#ensayo");
 const contenidoOriginal = document.querySelector(".contenido-ensayo");
 
 // Seleccionamos los seis apartados del ensayo
@@ -14,7 +13,7 @@ const apartados = [
     contenidoOriginal.querySelector(".conclusion-ensayo")
 ];
 
-// Posición del apartado que se está mostrando
+// Guardamos la posición del apartado que se está mostrando
 let apartadoActual = 0;
 
 
@@ -82,9 +81,8 @@ function mostrarApartado() {
 
     const apartado = apartados[apartadoActual];
 
-    // Obtenemos el título
+    // Obtenemos y mostramos el título
     const titulo = apartado.querySelector("h3");
-
     tituloApartado.textContent = titulo.textContent;
 
     // Mostramos el número de apartado
