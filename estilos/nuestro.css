@@ -414,6 +414,7 @@ a {
 
 #rizoma canvas {
     display: block;
+    touch-action: none;
 }
 
 .intro-archivo p {

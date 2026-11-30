@@ -28,6 +28,7 @@ async function setup() {
   const contenedor = document.querySelector('#rizoma');
   const lienzo = createCanvas(contenedor.clientWidth, contenedor.clientHeight, WEBGL);
   lienzo.parent(contenedor);
+  lienzo.elt.style.touchAction = 'none';
   camara = createCamera();
 
   const piezas = await cargarArchivo();
@@ -105,8 +106,8 @@ function puntoEnEsfera(radio) {
 function draw() {
   background(0);
 
-  if (!fichaAbierta) {
-    orbitControl();
+  if (!fichaAbierta && vista === 'esfera') {
+    orbitControl(1, 1, 0.5);
   }
   // Dónde cae cada recuerdo en la pantalla, con la cámara de este cuadro
   for (let i = 0; i < fotos.length; i++) {
@@ -185,6 +186,12 @@ function mouseReleased() {
     const foto = buscarFotoCercana(mouseX, mouseY);
     if (foto !== null) {
       abrirPieza(foto);
+  }
+}
+
+function touchMoved(event) {
+  if (vista === 'esfera' && !fichaAbierta && event.target.tagName === 'CANVAS') {
+    return false;
   }
 }
 
@@ -429,3 +436,5 @@ function cambiarVista() {
     boton.innerText = 'Ver como lista';
   }
 }
+
+
